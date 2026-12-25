@@ -4,6 +4,8 @@ Host a remote MCP server on Catalyst by Zoho as an AppSail app that answers Stre
 
 I work on Catalyst at Zoho. This guide is my own and not official documentation.
 
+This guide is about running **your own** MCP server code. To let an agent manage your Catalyst projects instead, connect it to the official [Catalyst MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/).
+
 ## Is this the same as the Catalyst MCP server?
 
 No. The [Catalyst MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) is a finished server from Zoho that lets an agent work in your Catalyst console. This page is about hosting a server that you write, with your own tools.

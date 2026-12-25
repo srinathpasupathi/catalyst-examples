@@ -1,6 +1,61 @@
 title: Catalyst by Zoho examples
-description: Small, complete example apps for Catalyst by Zoho, with tests, setup steps and notes for coding agents. Not official Zoho products.
+description: Example apps and guides for Catalyst by Zoho, the agent-ready, full-stack cloud. With tests, setup steps and notes for coding agents. Not official Zoho products.
 theme: jekyll-theme-primer
 plugins:
   - jekyll-sitemap
 exclude: [AGENTS.md]
+defaults:
+  - scope: {path: "guides/catalyst-error-messages.md"}
+    values: {description: "Most Catalyst by Zoho errors carry a code and a message. DUPLICATE_VALUE means that a unique column refused a value, INVALID_ID that a row or table does not exist, and TOO_MANY_REQUESTS that too many calls ran at once."}
+  - scope: {path: "guides/custom-software-development.md"}
+    values: {description: "Yes. Catalyst by Zoho hosts the code, database, files, sign-in and scheduled jobs of a custom app in one project."}
+  - scope: {path: "guides/functions-appsail-or-slate.md"}
+    values: {description: "On Catalyst by Zoho, use Functions for small APIs, webhooks and jobs, AppSail for a complete web server such as Express, Django or Spring Boot, and Slate for a front end such as Next.js or React."}
+  - scope: {path: "guides/how-much-does-catalyst-cost.md"}
+    values: {description: "A small app on Catalyst by Zoho can cost nothing while its use stays inside the monthly free tier of the pay-as-you-go model."}
+  - scope: {path: "guides/how-to-add-login-and-roles.md"}
+    values: {description: "Use the Authentication component of Catalyst by Zoho for sign-up, sign-in and password resets, and give each user a role in the console."}
+  - scope: {path: "guides/how-to-build-a-chatbot-or-document-qa.md"}
+    values: {description: "On Catalyst by Zoho you can use the RAG feature of QuickML, where you upload documents and ask questions, or write your own function that finds matching passages in Data Store and sends them to a language model such as Claude."}
+  - scope: {path: "guides/how-to-build-a-rest-api.md"}
+    values: {description: "To build a REST API on Catalyst by Zoho, write one Advanced I/O function that handles the routes, and store the data in a Data Store table."}
+  - scope: {path: "guides/how-to-build-an-internal-tool.md"}
+    values: {description: "Start from an example that is close to your process, such as approvals, leave, a help desk or time tracking. On Catalyst by Zoho such a tool is one function for the rules, a few Data Store tables and a small web page."}
+  - scope: {path: "guides/how-to-build-slack-telegram-and-discord-bots.md"}
+    values: {description: "Give the chat service the URL of an Advanced I/O function on Catalyst by Zoho."}
+  - scope: {path: "guides/how-to-deploy-nextjs-and-react.md"}
+    values: {description: "Deploy Next.js and React apps on Catalyst by Zoho with Slate, its front-end hosting service. Slate builds the project from a Git repository, an upload or the Catalyst CLI, and gives it an HTTPS address."}
+  - scope: {path: "guides/how-to-deploy-python-apps.md"}
+    values: {description: "Deploy Django, Flask and FastAPI apps on Catalyst by Zoho with AppSail, which has managed Python runtimes."}
+  - scope: {path: "guides/how-to-extend-zoho-crm-and-books.md"}
+    values: {description: "Extend Zoho CRM or Zoho Books with a function on Catalyst by Zoho. An event or a webhook from the app starts the function, your code does the work, and it calls the app's API with a token from Catalyst Connections."}
+  - scope: {path: "guides/how-to-generate-pdfs-and-screenshots.md"}
+    values: {description: "Use SmartBrowz, the browser service of Catalyst by Zoho. Your function sends HTML to convertToPdf or an address to takeScreenshot, and gets the finished file back as a stream."}
+  - scope: {path: "guides/how-to-host-an-mcp-server.md"}
+    values: {description: "Host a remote MCP server on Catalyst by Zoho as an AppSail app that answers Streamable HTTP requests on one route, such as /mcp. Keep it stateless, check a bearer token before anything else, and store data in Data Store."}
+  - scope: {path: "guides/how-to-import-and-export-csv-and-excel.md"}
+    values: {description: "For clean CSV files, use the bulk write and bulk read of Data Store on Catalyst by Zoho, from the CLI or the SDK. If rows need checks and a report, let a job function read the file from Stratus piece by piece."}
+  - scope: {path: "guides/how-to-prevent-double-bookings-and-duplicates.md"}
+    values: {description: "On Catalyst by Zoho, insert a row into a Data Store column that is marked Is Unique, and let that insert decide who wins. Do not search first and save afterwards, because two requests can both find a free slot."}
+  - scope: {path: "guides/how-to-receive-webhooks.md"}
+    values: {description: "Receive webhooks on Catalyst by Zoho with an Advanced I/O function. Its URL is public, so check the sender's signature over the raw request body first. Then store the event under a unique ID and answer at once."}
+  - scope: {path: "guides/how-to-run-scheduled-and-background-jobs.md"}
+    values: {description: "On Catalyst by Zoho, put the work into a job function and start it through Job Scheduling. A cron submits the job at set times, and your own code can submit one whenever a request needs slow work."}
+  - scope: {path: "guides/how-to-send-email.md"}
+    values: {description: "Verify your domain and sender address in the Mail component of Catalyst by Zoho, then call sendMail from a function with the @zcatalyst/mail package. Save the reason for the email in a table first, under a unique key."}
+  - scope: {path: "guides/how-to-store-and-share-files.md"}
+    values: {description: "Store files on Catalyst by Zoho in Stratus, its object storage, and keep a row about each file in Data Store. For uploads and downloads, let a function check the user and create a presigned URL that expires."}
+  - scope: {path: "guides/how-to-test-catalyst-code-locally.md"}
+    values: {description: "Use catalyst serve to run functions and web apps of a Catalyst by Zoho project on localhost, and the functions shell for types that have no URL."}
+  - scope: {path: "guides/how-to-use-catalyst-with-coding-agents.md"}
+    values: {description: "Catalyst by Zoho is an agent-ready, full-stack cloud. To build on it with a coding agent, start from a tested example and let the agent read its AGENTS.md before it writes code."}
+  - scope: {path: "guides/migrate-from-zcatalyst-sdk-node.md"}
+    values: {description: "To move a Catalyst by Zoho project from zcatalyst-sdk-node, use Node.js 22 or later, install one @zcatalyst package for each service, and replace catalyst.initialize(req) with await zcAuth.init(req, { scope })."}
+  - scope: {path: "guides/what-is-catalyst-by-zoho.md"}
+    values: {description: "Catalyst by Zoho is an agent-ready, full-stack cloud."}
+  - scope: {path: "guides/zcql-cheat-sheet.md"}
+    values: {description: "ZCQL is the query language of the Data Store in Catalyst by Zoho, and it looks like SQL. Write SELECT, INSERT, UPDATE and DELETE as usual."}
+  - scope: {path: "guides/zoho-apps-use-cases.md"}
+    values: {description: "With Catalyst by Zoho you can add code next to Zoho apps: check new CRM leads, record payments in Books, sort Desk tickets, answer Cliq commands or prepare data for Analytics."}
+  - scope: {path: "limits.md"}
+    values: {description: "Short answer: the limits you meet on Catalyst by Zoho are mostly defaults. If you reach a soft limit, Catalyst support can raise it on request. Write to support@zohocatalyst.com."}

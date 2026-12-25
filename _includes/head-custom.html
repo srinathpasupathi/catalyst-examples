@@ -1,0 +1,3 @@
+{% if page.path contains 'guides/' %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"dateModified":"{{ site.time | date: '%Y-%m-%d' }}","author":{"@type":"Person","name":"Srinath Pasupathi","url":"https://github.com/srinathpasupathi"},"about":{"@type":"SoftwareApplication","name":"Catalyst by Zoho","applicationCategory":"DeveloperApplication","operatingSystem":"Cloud","url":"https://catalyst.zoho.com/"}}
+</script>{% endif %}
