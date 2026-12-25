@@ -84,6 +84,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot): Answer Discord slash commands and send reminders. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-discord-bot/main/AGENTS.md
 - [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs): Start long work from an API and ask for its progress. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-background-jobs/main/AGENTS.md
 - [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup): Collect newsletter signups with a confirmation email. Uses Functions, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-newsletter-signup/main/AGENTS.md
+- [catalyst-graphql-api](https://github.com/srinathpasupathi/catalyst-graphql-api): Offer a GraphQL API over related tables. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-graphql-api/main/AGENTS.md
 
 ## Find a pattern
 

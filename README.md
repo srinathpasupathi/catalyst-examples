@@ -98,6 +98,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Answer Discord slash commands and send reminders | [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot) | Functions, Job Scheduling, Data Store | Node.js | The real Discord: the test used a stand-in |
 | Start long work from an API and ask for its progress | [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs) | Functions, Job Scheduling, Data Store | Node.js | A cron made in the console |
 | Collect newsletter signups with a confirmation email | [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup) | Functions, Data Store, Mail | Node.js | Sending real email |
+| Offer a GraphQL API over related tables | [catalyst-graphql-api](https://github.com/srinathpasupathi/catalyst-graphql-api) | Functions, Data Store | Node.js | Tables with many thousands of rows |
 
 ## How they were tested
 
