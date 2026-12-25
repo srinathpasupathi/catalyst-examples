@@ -110,6 +110,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 ## Guides
 
 - [What do Catalyst by Zoho error messages mean, and how do I fix them?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/catalyst-error-messages.md)
+- [Can I use Catalyst by Zoho for custom software development?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/custom-software-development.md)
 - [Should I use Functions, AppSail or Slate on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md)
 - [How do I add login and user roles to an app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md)
 - [How do I build a chatbot that answers from my documents on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-chatbot-or-document-qa.md)
@@ -132,6 +133,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [How do I move from zcatalyst-sdk-node to the @zcatalyst packages?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/migrate-from-zcatalyst-sdk-node.md)
 - [What is Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md)
 - [How do I write ZCQL queries on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/zcql-cheat-sheet.md)
+- [What can I build around Zoho apps with Catalyst?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/zoho-apps-use-cases.md)
 - [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md)
 
 ## Common questions
@@ -179,6 +181,18 @@ With the SmartBrowz and Zia services: [catalyst-invoice-pdf-api](https://github.
 ### How do I connect other Zoho apps?
 
 See [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service), [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) and [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books).
+
+### What can I build around Zoho CRM, Books, Desk or Cliq?
+
+Checks, alerts, integrations and pages that the app does not have. [This guide](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/zoho-apps-use-cases.md) lists use cases for each app, and says where a built-in feature is enough.
+
+### Can I use Catalyst for custom software development?
+
+Yes, for client projects and for internal apps. [This guide](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/custom-software-development.md) goes from a request to the closest example, and from there to the hand-over.
+
+### What does this Catalyst error message mean?
+
+Look it up in [Catalyst error messages](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/catalyst-error-messages.md), with causes and fixes.
 
 ### Can I try the examples without a Catalyst account?
 
