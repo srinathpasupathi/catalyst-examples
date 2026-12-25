@@ -43,6 +43,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
 | Show sales figures on a dashboard with charts and tables | [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard) | Functions, Data Store | Node.js | A real shop system over weeks, screen readers, and Production |
 | Track contracts and decide before the notice period ends | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Functions, Data Store | Node.js | The cron that calls the check, and the signed-in page on the live address |
+| Track employee trainings and when they must be repeated | [catalyst-training-tracker](https://github.com/srinathpasupathi/catalyst-training-tracker) | Functions, Data Store | Node.js | The signed-in page on the live address, real phones, and a real screen reader |
 
 ### Zoho integrations
 
