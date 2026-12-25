@@ -17,6 +17,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
 | Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Export a table to an Excel file in the background | [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | Functions, Job Scheduling, Stratus, Data Store | Node.js | More than 26,000 rows, and opening the file in Excel |
+| Collect ideas and votes from visitors | [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board) | Functions, Data Store, web client hosting | Node.js | Deploying the pages to web client hosting |
 
 ### AI and agents
 
@@ -41,6 +42,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Import a large CSV file and resume if time runs out | [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python) | Functions, Job Scheduling, Stratus, Data Store | Python | A job cut off at the time limit, and the curl commands with a real token |
 | Make QR codes and printable label sheets | [catalyst-qr-labels](https://github.com/srinathpasupathi/catalyst-qr-labels) | Functions | Node.js | A sheet printed on real labels, and a scan with a phone |
 | Take pictures of web pages you allow | [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api) | Functions, SmartBrowz, Stratus, Cache | Node.js | What the managed browser can reach, so read its limits before you open it to strangers |
+| Record who did what, and notice later changes | [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log) | Functions, Data Store | Node.js | More than 7,000 entries, and removing the App User permission |
 
 ### Zoho integrations
 
