@@ -6,6 +6,12 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 
 ## Pick an example
 
+### Starters
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
+
 ### Business apps
 
 | You want to | Example | Catalyst services | Built with | Not tested live |
@@ -45,6 +51,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Record who did what, and notice later changes | [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log) | Functions, Data Store | Node.js | More than 7,000 entries, and removing the App User permission |
 | Convert currencies with daily European Central Bank rates | [catalyst-currency-rates](https://github.com/srinathpasupathi/catalyst-currency-rates) | Functions, Job Scheduling, Data Store | Python | The ECB site being unreachable |
 | Send browser push notifications | [catalyst-web-push](https://github.com/srinathpasupathi/catalyst-web-push) | Functions, Job Scheduling, Data Store, web client hosting | Node.js | A message arriving in a real browser, and subscribing in the page |
+| Get an alert when a scheduled job did not run | [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
 
 ### Zoho integrations
 
