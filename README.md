@@ -49,6 +49,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Sort support messages with Claude and fall back to a person | [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage) | Functions, Data Store | Node.js, Claude API | The call to Claude |
 | Answer questions from your own documents, with checked citations | [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa) | Functions, Data Store, Authentication, web client hosting | Node.js, Claude API | The call to Claude, and sign-in |
 | Scan documents and find them by the words in them | [catalyst-document-archive](https://github.com/srinathpasupathi/catalyst-document-archive) | Functions, Data Store, Stratus, Zia OCR | Node.js | Real paper scans, handwriting, and more than 3,000 documents |
+| Give each app its own key and daily budget for Claude | [catalyst-ai-gateway](https://github.com/srinathpasupathi/catalyst-ai-gateway) | Functions, Data Store | Node.js | The real Claude API, only a stand-in for it |
 | Host an MCP server in Python | [catalyst-python-mcp-server](https://github.com/srinathpasupathi/catalyst-python-mcp-server) | AppSail, Data Store | Python | Tool calls from inside Claude Code, Codex or Cursor |
 
 ### APIs and building blocks
@@ -126,6 +127,7 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 
 ## Guides
 
+- [What do Catalyst by Zoho error messages mean, and how do I fix them?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/catalyst-error-messages.md)
 - [Should I use Functions, AppSail or Slate on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md)
 - [How do I add login and user roles to an app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md)
 - [How do I build a chatbot that answers from my documents on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-chatbot-or-document-qa.md)
@@ -145,7 +147,9 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 - [How do I store and share files on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-store-and-share-files.md)
 - [How do I test Catalyst by Zoho code on my own computer?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-test-catalyst-code-locally.md)
 - [How do I use Catalyst by Zoho with Claude Code, Codex or Cursor?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-use-catalyst-with-coding-agents.md)
+- [How do I move from zcatalyst-sdk-node to the @zcatalyst packages?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/migrate-from-zcatalyst-sdk-node.md)
 - [What is Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md)
+- [How do I write ZCQL queries on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/zcql-cheat-sheet.md)
 - [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md)
 
 ## Common questions
