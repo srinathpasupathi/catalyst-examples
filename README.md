@@ -1,0 +1,77 @@
+# Catalyst by Zoho examples
+
+Small, complete apps for [Catalyst by Zoho](https://catalyst.zoho.com/), a serverless platform with functions, app hosting, a database, file storage, scheduled jobs and sign-in. Each one has its own repository, tests and setup steps.
+
+I work on Catalyst at Zoho. These are my own examples, not official Zoho products.
+
+## Pick an example
+
+### Business apps
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Take bookings without double booking | [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking) | Functions, Data Store, web client hosting | Node.js | More than 14 bookings at once |
+| Sell stock without overselling | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory) | Functions, Job Scheduling, Data Store | Node.js | A process killed half way, orders with several products |
+| Submit, approve and reject expenses with an audit trail | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals) | Functions, Data Store, Authentication, web client hosting | Node.js | Everything after sign-in, which is the main path |
+| Tickets, replies and internal notes | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk) | Functions, Data Store, Authentication, web client hosting | Node.js | Sign-in, and isolation between real customers |
+| Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
+
+### AI and agents
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Host a remote MCP server | [catalyst-mcp-server-starter](https://github.com/srinathpasupathi/catalyst-mcp-server-starter) | AppSail, Data Store | Node.js | Claude Code and Cursor as clients. A client built with the MCP SDK was used |
+| Sort support messages with Claude and fall back to a person | [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage) | Functions, Data Store | Node.js, Claude API | The call to Claude |
+| Answer questions from your own documents, with checked citations | [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa) | Functions, Data Store, Authentication, web client hosting | Node.js, Claude API | The call to Claude, and sign-in |
+
+### APIs and building blocks
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Add API keys and rate limits to an API | [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys) | Functions, Data Store, Cache | Node.js | Very high request rates on one key |
+| Switch features on for some users without a deployment | [catalyst-feature-flags](https://github.com/srinathpasupathi/catalyst-feature-flags) | Functions, Data Store, Cache | Node.js | Calls from a browser on an authorized domain |
+| Make short links and count clicks | [catalyst-url-shortener](https://github.com/srinathpasupathi/catalyst-url-shortener) | Functions, Data Store, Cache, Authentication, Slate | Node.js, React | Sign-in |
+| Check sites on a schedule and show a status page | [catalyst-uptime-monitor](https://github.com/srinathpasupathi/catalyst-uptime-monitor) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
+| Turn JSON into a stored PDF with an expiring link | [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api) | Functions, SmartBrowz, Stratus, Data Store | Node.js | Sustained load |
+| Host a FastAPI app | [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) | AppSail, Data Store | Python, FastAPI | Lost connections |
+
+### Zoho integrations
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Call Zoho APIs with a valid access token | [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service) | Functions, Connections, Cache, Data Store | Node.js | Anything with a real Zoho account |
+| Find Zoho CRM records that share a phone number | [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) | Functions, Connections, Data Store | Node.js | Anything with a real Zoho CRM account |
+
+## How they were tested
+
+Every example has automated tests that run on GitHub and need no Catalyst account. The parts named as live in each README also ran on a real Catalyst project on 25 December 2026, in the Development environment in the India data centre. The last column above names the main gaps, and the README and RESULTS.md of each example have the full list. None of them was tested in the Production environment or in another data centre.
+
+## Use one with a coding agent
+
+1. Clone the example and open it in Claude Code, Codex or Cursor.
+2. Paste the prompt from its `PROMPT.md`.
+
+[llms.txt](llms.txt) lists every example in a form that is easy for an agent to read.
+
+## Good to know before you write code for Catalyst
+
+These come from building and testing the examples. They are observations, not documented guarantees.
+
+- Use the modular `@zcatalyst/*` packages (1.x) on Node.js 22 or later, with the function stack `node24`. On Node 20, npm quietly installs an old 0.0.x version.
+- Pass the scope to `zcAuth.init` every time, and always pass the app to the service class, so calls run with the scope you chose.
+- Call `await zcAuth.init()` in the browser before `isUserAuthenticated()`.
+- A conditional UPDATE is not a lock. To let one request win, insert into a unique column and treat `DUPLICATE_VALUE` as "somebody else was first".
+- `LIMIT` in ZCQL counts from 1: the second page of 100 is `LIMIT 101,100`.
+- `LIKE` in ZCQL uses `*`, not `%`.
+- `=` in ZCQL ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
+- `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function.
+
+## Something wrong?
+
+Open an issue in the repository of that example. For help with Catalyst itself, use the [Catalyst documentation](https://docs.catalyst.zoho.com/en/).
+
+## License
+
+MIT, here and in every example.

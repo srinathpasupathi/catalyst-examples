@@ -1,0 +1,50 @@
+# Catalyst by Zoho examples
+
+> Small, complete example apps for Catalyst by Zoho, a serverless platform. Each repository has a README, an AGENTS.md for coding agents, a PROMPT.md to paste, tests, and a RESULTS.md that says what was tested live.
+
+I work on Catalyst at Zoho. These are my own examples, not official Zoho products.
+
+## Business apps
+
+- [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): Take bookings without double booking. Uses Functions, Data Store, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-appointment-booking/main/AGENTS.md
+- [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory): Sell stock without overselling. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-order-inventory/main/AGENTS.md
+- [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals): Submit, approve and reject expenses with an audit trail. Uses Functions, Data Store, Authentication, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-expense-approvals/main/AGENTS.md
+- [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk): Tickets, replies and internal notes. Uses Functions, Data Store, Authentication, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-helpdesk/main/AGENTS.md
+- [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter): Start a multi-tenant web app with workspaces and roles. Uses Functions, Data Store, Authentication, Slate. Node.js, React. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-saas-starter/main/AGENTS.md
+
+## AI and agents
+
+- [catalyst-mcp-server-starter](https://github.com/srinathpasupathi/catalyst-mcp-server-starter): Host a remote MCP server. Uses AppSail, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-mcp-server-starter/main/AGENTS.md
+- [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage): Sort support messages with Claude and fall back to a person. Uses Functions, Data Store. Node.js, Claude API. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-ai-support-triage/main/AGENTS.md
+- [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa): Answer questions from your own documents, with checked citations. Uses Functions, Data Store, Authentication, web client hosting. Node.js, Claude API. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-docs-qa/main/AGENTS.md
+
+## APIs and building blocks
+
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): Add API keys and rate limits to an API. Uses Functions, Data Store, Cache. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-api-keys/main/AGENTS.md
+- [catalyst-feature-flags](https://github.com/srinathpasupathi/catalyst-feature-flags): Switch features on for some users without a deployment. Uses Functions, Data Store, Cache. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-feature-flags/main/AGENTS.md
+- [catalyst-url-shortener](https://github.com/srinathpasupathi/catalyst-url-shortener): Make short links and count clicks. Uses Functions, Data Store, Cache, Authentication, Slate. Node.js, React. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-url-shortener/main/AGENTS.md
+- [catalyst-uptime-monitor](https://github.com/srinathpasupathi/catalyst-uptime-monitor): Check sites on a schedule and show a status page. Uses Functions, Job Scheduling, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-uptime-monitor/main/AGENTS.md
+- [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api): Turn JSON into a stored PDF with an expiring link. Uses Functions, SmartBrowz, Stratus, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-invoice-pdf-api/main/AGENTS.md
+- [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api): Host a FastAPI app. Uses AppSail, Data Store. Python, FastAPI. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-fastapi-inventory-api/main/AGENTS.md
+
+## Zoho integrations
+
+- [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): Call Zoho APIs with a valid access token. Uses Functions, Connections, Cache, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-token-service/main/AGENTS.md
+- [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): Find Zoho CRM records that share a phone number. Uses Functions, Connections, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-crm-duplicate-phone-check/main/AGENTS.md
+
+## Good to know
+
+- Use the modular `@zcatalyst/*` packages (1.x) on Node.js 22 or later, with the function stack `node24`. On Node 20, npm quietly installs an old 0.0.x version.
+- Pass the scope to `zcAuth.init` every time, and always pass the app to the service class, so calls run with the scope you chose.
+- Call `await zcAuth.init()` in the browser before `isUserAuthenticated()`.
+- A conditional UPDATE is not a lock. To let one request win, insert into a unique column and treat `DUPLICATE_VALUE` as "somebody else was first".
+- `LIMIT` in ZCQL counts from 1: the second page of 100 is `LIMIT 101,100`.
+- `LIKE` in ZCQL uses `*`, not `%`.
+- `=` in ZCQL ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
+- `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function.
+
+## Official documentation
+
+- [Catalyst documentation](https://docs.catalyst.zoho.com/en/)
