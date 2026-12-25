@@ -36,6 +36,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Run surveys with one-time invitations, totals and CSV export | [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey) | Functions, Data Store | Node.js | Opening the CSV in a spreadsheet program |
 | Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
 | Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
+| Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
 
 ### AI and agents
 
@@ -46,6 +47,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Sort support messages with Claude and fall back to a person | [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage) | Functions, Data Store | Node.js, Claude API | The call to Claude |
 | Answer questions from your own documents, with checked citations | [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa) | Functions, Data Store, Authentication, web client hosting | Node.js, Claude API | The call to Claude, and sign-in |
 | Scan documents and find them by the words in them | [catalyst-document-archive](https://github.com/srinathpasupathi/catalyst-document-archive) | Functions, Data Store, Stratus, Zia OCR | Node.js | Real paper scans, handwriting, and more than 3,000 documents |
+| Host an MCP server in Python | [catalyst-python-mcp-server](https://github.com/srinathpasupathi/catalyst-python-mcp-server) | AppSail, Data Store | Python | Tool calls from inside Claude Code, Codex or Cursor |
 
 ### APIs and building blocks
 
@@ -75,7 +77,9 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Email a daily or weekly report from a table, once per period | [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a run started by a cron |
 | Count page views on a small website without storing who came | [catalyst-page-analytics](https://github.com/srinathpasupathi/catalyst-page-analytics) | Functions, Job Scheduling, Data Store | Node.js | The hourly cron, and browsers other than Chrome |
 | Look at incoming webhooks and send them again with curl | [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector) | Functions, Job Scheduling, Data Store | Node.js | Events from a real webhook provider |
+| Create, check and redeem coupon codes | [catalyst-coupon-codes](https://github.com/srinathpasupathi/catalyst-coupon-codes) | Functions, Data Store | Node.js | A popular code under load for a longer time |
 | Answer Discord slash commands and send reminders | [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot) | Functions, Job Scheduling, Data Store | Node.js | The real Discord: the test used a stand-in |
+| Collect newsletter signups with a confirmation email | [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup) | Functions, Data Store, Mail | Node.js | Sending real email |
 
 ### Zoho integrations
 
@@ -119,11 +123,17 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 
 ## Guides
 
+- [Should I use Functions, AppSail or Slate on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md)
 - [How do I build a REST API on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md)
 - [How do I deploy a Next.js or React app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-nextjs-and-react.md)
 - [How do I deploy a Django, Flask or FastAPI app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-python-apps.md)
+- [How do I extend Zoho CRM or Zoho Books with custom code?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-extend-zoho-crm-and-books.md)
 - [How do I host a remote MCP server on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-host-an-mcp-server.md)
+- [How do I prevent double bookings and duplicate records on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-prevent-double-bookings-and-duplicates.md)
+- [How do I receive webhooks on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md)
 - [How do I run scheduled and background jobs on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-run-scheduled-and-background-jobs.md)
+- [How do I store and share files on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-store-and-share-files.md)
+- [How do I use Catalyst by Zoho with Claude Code, Codex or Cursor?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-use-catalyst-with-coding-agents.md)
 - [What is Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md)
 - [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md)
 
@@ -190,6 +200,7 @@ These come from building and testing the examples. They are observations, not do
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
 - The key for the function folder in `catalyst.json` is `source`. Routes follow directly after the function URL, without `/execute`.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- By default, a table takes two unique Var Char columns. If you need more, join two values in one column or ask Catalyst support.
 - A `job_name` has 1 to 20 characters. If you build it from an ID, use only a part of the ID.
 - Send your own keys in a header such as `x-api-key`. In a test, `Authorization: Bearer` got a 401 from Catalyst before the function ran.
 - The query does not arrive exactly as it was sent: a repeated key arrives once, and `%20` becomes `+`. Put values that must stay exact into the body.

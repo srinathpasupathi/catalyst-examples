@@ -15,7 +15,7 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 
 ## What does a job function look like?
 
-This is the whole of [`functions/check_heartbeats/index.js`](https://github.com/srinathpasupathi/catalyst-cron-heartbeat/blob/main/functions/check_heartbeats/index.js) from catalyst-cron-heartbeat. It ran on a real five-minute schedule in the live test:
+This is the whole of [`functions/check_heartbeats/index.js`](https://github.com/srinathpasupathi/catalyst-cron-heartbeat/blob/main/functions/check_heartbeats/index.js) from catalyst-cron-heartbeat. In the live test, a cron ran it every 2 minutes, with the email call replaced by a log line:
 
 ```js
 'use strict';
