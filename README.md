@@ -32,6 +32,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Export a table to an Excel file in the background | [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | Functions, Job Scheduling, Stratus, Data Store | Node.js | More than 26,000 rows, and opening the file in Excel |
 | Collect ideas and votes from visitors | [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board) | Functions, Data Store, web client hosting | Node.js | Deploying the pages to web client hosting |
 | Let people ask for days off and keep every balance right | [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | Functions, Data Store | Node.js | The page after signing in, and real sign-in |
+| Run surveys with one-time invitations, totals and CSV export | [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey) | Functions, Data Store | Node.js | Opening the CSV in a spreadsheet program |
 
 ### AI and agents
 
@@ -67,6 +68,9 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Publish events that people subscribe to in their calendar | [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed) | Functions, Data Store | Node.js | A subscription from a real calendar app |
 | Upload an image once and load it in several sizes | [catalyst-image-resizer](https://github.com/srinathpasupathi/catalyst-image-resizer) | Functions, Stratus | Node.js, WebAssembly | Real phone photos, and a CDN in front |
 | Read RSS and Atom feeds and make one digest a day | [catalyst-feed-digest](https://github.com/srinathpasupathi/catalyst-feed-digest) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a cron made in the console |
+| Receive webhooks and deliver them with retries, a dead-letter list and replay | [catalyst-webhook-relay](https://github.com/srinathpasupathi/catalyst-webhook-relay) | Functions, Job Scheduling, Data Store | Node.js | Real senders, and more than 100 waiting events |
+| Email a daily or weekly report from a table, once per period | [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a run started by a cron |
+| Count page views on a small website without storing who came | [catalyst-page-analytics](https://github.com/srinathpasupathi/catalyst-page-analytics) | Functions, Job Scheduling, Data Store | Node.js | The hourly cron, and browsers other than Chrome |
 
 ### Zoho integrations
 
@@ -95,14 +99,60 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 | Lists with pages, and search | [catalyst-crud-quickstart/store.js](https://github.com/srinathpasupathi/catalyst-crud-quickstart/blob/main/functions/products_api/store.js) |
 | Only one request may win | [catalyst-order-inventory/store.js](https://github.com/srinathpasupathi/catalyst-order-inventory/blob/main/functions/orders_api/lib/store.js) |
 | Tell your own repeated insert from somebody else's | [catalyst-form-backend/store.js](https://github.com/srinathpasupathi/catalyst-form-backend/blob/main/functions/form_backend/lib/store.js) |
+| A job function and its cron, from nothing | [catalyst-crud-quickstart/AGENTS.md](https://github.com/srinathpasupathi/catalyst-crud-quickstart/blob/main/AGENTS.md) |
 | A job that ends things after a time | [catalyst-order-inventory/index.js](https://github.com/srinathpasupathi/catalyst-order-inventory/blob/main/functions/release_expired/index.js) |
 | Create the job pool and the cron | [catalyst-cron-heartbeat/README.md](https://github.com/srinathpasupathi/catalyst-cron-heartbeat/blob/main/README.md) |
 | Send an email | [catalyst-cron-heartbeat/email.js](https://github.com/srinathpasupathi/catalyst-cron-heartbeat/blob/main/functions/check_heartbeats/email.js) |
 | Share code between two functions | [catalyst-order-inventory/sync-lib.js](https://github.com/srinathpasupathi/catalyst-order-inventory/blob/main/scripts/sync-lib.js) |
 | Test with the real SDK and no account | [catalyst-appointment-booking/fake-catalyst.js](https://github.com/srinathpasupathi/catalyst-appointment-booking/blob/main/dev/fake-catalyst.js) |
 | Access keys for your own API | [catalyst-api-keys/keys.js](https://github.com/srinathpasupathi/catalyst-api-keys/blob/main/functions/api_keys_demo/api-keys/keys.js) |
-| Upload and send files | [catalyst-file-share/shares.js](https://github.com/srinathpasupathi/catalyst-file-share/blob/main/functions/file_share/lib/shares.js) |
+| Upload and send files with signed links | [catalyst-file-share/shares.js](https://github.com/srinathpasupathi/catalyst-file-share/blob/main/functions/file_share/lib/shares.js) |
+| Store and read a private file inside a function | [catalyst-image-resizer/catalyst.js](https://github.com/srinathpasupathi/catalyst-image-resizer/blob/main/functions/image_resizer/lib/catalyst.js) |
+| Test file storage with the real SDK | [catalyst-image-resizer/fake-https.js](https://github.com/srinathpasupathi/catalyst-image-resizer/blob/main/test/fake-https.js) |
+| Receive a signed webhook and try again later | [catalyst-webhook-relay/worker.js](https://github.com/srinathpasupathi/catalyst-webhook-relay/blob/main/functions/webhook_worker/worker.js) |
 | A server that keeps running | [catalyst-express-starter/app.js](https://github.com/srinathpasupathi/catalyst-express-starter/blob/main/app/app.js) |
+
+## Common questions
+
+### How do I build a REST API with a database on Catalyst by Zoho?
+
+With one function and one Data Store table. [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart) is the smallest complete example.
+
+### Can I deploy Express, Django, Flask, FastAPI or Spring Boot?
+
+Yes, on AppSail. See [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter), [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter), [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter), [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) and [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter). Django's ORM does not work with Data Store.
+
+### Can I deploy Next.js?
+
+Yes, on Slate. [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter) names the version that was tested and what did not work.
+
+### How do I run a scheduled job?
+
+With a job function, a job pool and a cron. [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports) and [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat) have the steps.
+
+### How do I host an MCP server?
+
+On AppSail, over Streamable HTTP. Start from [catalyst-mcp-server-starter](https://github.com/srinathpasupathi/catalyst-mcp-server-starter). [catalyst-agent-memory](https://github.com/srinathpasupathi/catalyst-agent-memory) is a complete one with a database.
+
+### How do I stop two people from booking the same slot?
+
+Insert a row into a unique column and let the insert decide. A SELECT first, or a conditional UPDATE, is not enough. See [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking).
+
+### Which JavaScript SDK should new code use?
+
+The modular `@zcatalyst/*` packages on Node.js 22 or later. The older `zcatalyst-sdk-node` is [deprecated since 1 October 2026](https://docs.catalyst.zoho.com/en/announcements/2026/js-sdk-launch/).
+
+### How do I create PDFs, read receipts or take screenshots?
+
+With the SmartBrowz and Zia services: [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api), [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) and [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api).
+
+### How do I connect other Zoho apps?
+
+See [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service), [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) and [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books).
+
+### Can I try the examples without a Catalyst account?
+
+You can run all their tests, and several also have a local version. To deploy one you need a Catalyst project.
 
 ## Good to know before you write code for Catalyst
 
@@ -114,6 +164,7 @@ These come from building and testing the examples. They are observations, not do
 - Await `zcAuth.init(req, { scope })` in every request, or `zcAuth.init(context, { scope })` in a job. Always pass the scope, and pass the app to the service class: `new Datastore(app)`.
 - A job function ends with `context.closeWithSuccess()` or `context.closeWithFailure()`.
 - Run `npm ci` in the function folder before you deploy. The CLI uploads `node_modules`, and installs packages itself only if that folder is missing.
+- If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
 - The key for the function folder in `catalyst.json` is `source`. Routes follow directly after the function URL, without `/execute`.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
 - Do not call an environment variable `API_KEY`. The name is reserved.
