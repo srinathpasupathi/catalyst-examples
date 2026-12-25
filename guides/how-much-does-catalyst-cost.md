@@ -21,13 +21,14 @@ There are [two models](https://docs.catalyst.zoho.com/en/faq/billing/pricing-pla
 
 ## What is in the free tier?
 
-The [free tier](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/free-tier/) belongs to pay-as-you-go and starts again each month. Examples from that page:
+The [free tier](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/free-tier/) belongs to pay-as-you-go and starts again each month. The [full list](https://catalyst.zoho.com/free-tier/) has every amount, for example:
 
 - 25,000 GB-seconds of functions
-- 5,000 inserts into Data Store, and 2 GB-days of storage
-- 1,000 GET requests in Cache
+- 10,000 SELECT requests, 5,000 inserts and 2 GB-days of storage in Data Store
+- 5 GB of storage in Stratus
+- 100 emails
 
-A function with 128 MB that runs for one second uses 0.125 GB-seconds, so 25,000 GB-seconds are 200,000 such runs. The amounts are shared by all your projects.
+A function with 128 MB that runs for one second uses 0.125 GB-seconds, so 25,000 GB-seconds are 200,000 such runs. All your projects share these amounts.
 
 ## What is the minimum charge?
 
@@ -41,21 +42,21 @@ It can. [Development counts](https://docs.catalyst.zoho.com/en/faq/billing/devel
 
 Follow the [official steps](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/):
 
-1. List what one user action does, for example one call and one insert.
+1. List what one user action does, such as one call and one insert.
 2. Multiply by the actions you expect in a month.
 3. Subtract the free amounts, and look up the price of the rest.
 4. After a month, compare with **Forecast** under **Settings > Billing > Overview**.
 
 ## How do I get a warning before the bill grows?
 
-Create a [budget](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/billing-settings/) under **Settings > Billing > Budgets**, with email alerts at the percentages you choose. For a single project, a budget can also switch off Production at the threshold. The check runs every 30 minutes, so the use can go past it.
+Set a [budget](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/billing-settings/) under **Settings > Billing > Budgets**, with email alerts at the percentages you choose. For a single project, it can switch off Production at the threshold. It checks every 30 minutes, so use can go past it.
 
 ## What makes a small app expensive by accident?
 
 - **Old test projects.** Each can carry the minimum charge.
 - **A schedule that runs too often.** A job every minute runs about 43,000 times in a month.
 - **More memory than needed.** Twice the memory costs twice as much per second.
-- **Waiting inside a function.** A slow external service is paid as execution time.
+- **Waiting inside a function.** It counts as execution time.
 - **Endless retries.** Limit the attempts.
 - **An AppSail app that is called now and then.** By default, an instance stays [active for 5 minutes](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/), even for one request.
 

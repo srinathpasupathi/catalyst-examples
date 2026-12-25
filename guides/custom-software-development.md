@@ -9,18 +9,18 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 | The client asks for | Start from | What to know first |
 |---|---|---|
 | Approvals | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals), [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests), [catalyst-workflow-steps](https://github.com/srinathpasupathi/catalyst-workflow-steps) for several steps | In the first two, the pages after sign-in ran only on a local copy |
-| A client portal | [catalyst-client-portal](https://github.com/srinathpasupathi/catalyst-client-portal) | Projects, documents and approvals. People use an access key until you add sign-in |
-| A small CRM | [catalyst-simple-crm](https://github.com/srinathpasupathi/catalyst-simple-crm) | Contacts, deals and follow-ups. Compare with Zoho CRM and Bigin first |
+| A client portal | [catalyst-client-portal](https://github.com/srinathpasupathi/catalyst-client-portal) | Projects, documents and approvals. Sign-in is by access key |
+| A small CRM | [catalyst-simple-crm](https://github.com/srinathpasupathi/catalyst-simple-crm) | Contacts, deals, follow-ups. Compare Zoho CRM and Bigin first |
 | Field service | [catalyst-field-service](https://github.com/srinathpasupathi/catalyst-field-service) | Visits, a checklist, parts and a printable report. Not tested on a real phone |
 | Booking | [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking), [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Two people can want the last place at the same moment |
 | Stock and orders | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory), [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) | The first is in Node.js, the second in Python |
-| Quotes | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Records a click and a name. It is not a qualified electronic signature |
+| Quotes | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Records a click and a name. Not a qualified electronic signature |
 | Hiring | [catalyst-job-applications](https://github.com/srinathpasupathi/catalyst-job-applications) | A careers page, stages, notes and CVs. It does not score people |
 | Training records | [catalyst-training-tracker](https://github.com/srinathpasupathi/catalyst-training-tracker) | Who is due for which course. No reminders are sent |
 | An asset register | [catalyst-asset-tracker](https://github.com/srinathpasupathi/catalyst-asset-tracker) | Check-out, return, due dates and QR labels. One person per asset |
 | Contract dates | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Notice periods and decisions. It sends no messages |
 | A support desk | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk), [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Tickets, and help articles. Real customer sign-in was not tested in the first |
-| Reporting | [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard), [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports), [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | A page, a summary by email, or an .xlsx file. No real email was sent in the tests |
+| Reporting | [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard), [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports), [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | A page, an email or an .xlsx file. No real email was sent |
 | Integration between systems | [catalyst-webhook-relay](https://github.com/srinathpasupathi/catalyst-webhook-relay), [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python) | Retries for events, and checks for files |
 
 The README of each repository says what ran live, what ran only on a local copy, and what was not tested. The Production environment was not part of these tests.
@@ -30,7 +30,7 @@ The README of each repository says what ran live, what ran only on a local copy,
 1. **Try it locally.** Run the tests and, where the README offers one, the local copy with sample data.
 2. **Agree on the differences.** Write down what must change, and what stays out.
 3. **Deploy to [Development](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/development-environment/).** Create the tables and settings that the README lists.
-4. **Let the client test there.** Use invented records. The documentation says that Development should not stand in for Production permanently.
+4. **Let the client test there.** Use invented records. Development should not stand in for Production permanently.
 5. **Promote to Production.** The [first deployment](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/initial-deployment/) takes everything. In [later ones](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/subsequent-deployment/) you choose the changes and review the differences.
 6. **Test again in Production.** Addresses and IDs differ between the environments, so check webhooks, sign-in and schedules.
 

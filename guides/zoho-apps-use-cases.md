@@ -66,9 +66,9 @@ Code on Catalyst fits when the check needs your own data, a library, a page for 
 
 ## Tested examples
 
-- [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): phone numbers compared in one format. No real CRM account was used
-- [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): signed test events and a stand-in for Books. No real Stripe or Books account was used
-- [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): one place that hands out Zoho access tokens. Its Zoho side was not tested with a real account
+- [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): phone numbers compared in one format
+- [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): each Stripe payment and refund recorded once
+- [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): one place that hands out Zoho access tokens
 
 The Catalyst documentation also has tutorials for a [GitHub bot on Cliq](https://docs.catalyst.zoho.com/en/tutorials/githubbot/), a [WorkDrive sync app](https://docs.catalyst.zoho.com/en/tutorials/workdrivesync/) and a [deal prediction with CRM data](https://docs.catalyst.zoho.com/en/tutorials/crm-deal-prediction/).
 

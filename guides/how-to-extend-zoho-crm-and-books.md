@@ -56,9 +56,11 @@ Custom code on Catalyst makes sense when you need your own tables, background jo
 - [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): finds CRM records that share a phone number in different formats
 - [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads): stores a website form, then sends it to CRM as a lead or a note
 - [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): records Stripe payments and refunds in Books
+- [catalyst-zoho-crm-backup](https://github.com/srinathpasupathi/catalyst-zoho-crm-backup): keeps a daily state of chosen CRM records
+- [catalyst-zoho-books-payment-reminders](https://github.com/srinathpasupathi/catalyst-zoho-books-payment-reminders): a person approves each payment reminder
 - [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): Connections, and a fallback for an existing refresh token
 
-The Catalyst side of all three ran live with stand-ins for CRM, Books and Stripe. Try them with a test organization before you use real records.
+The Catalyst side of these ran live. CRM, Books and Stripe were stand-ins, and no real account was used. Try them with a test organization before you use real records.
 
 Related guides: [Webhooks](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md), [Double bookings](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-prevent-double-bookings-and-duplicates.md), [Internal tools](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-an-internal-tool.md)
 
