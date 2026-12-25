@@ -8,6 +8,8 @@ I work on Catalyst at Zoho. This page is my own and not official documentation. 
 
 Yes, soft limits can. They protect new projects and shared capacity, and support raises them when a project needs more. Some values may belong to how a feature works, so ask support about yours instead of assuming either way.
 
+The official documentation says this for AppSail: the number of instances of an app, the requests that one instance handles at once, and the 5 minutes before an idle instance stops can all be [increased case by case through support](https://docs.catalyst.zoho.com/en/faq/serverless/appsail-resource-limits/). Memory and disk size are settings that you change yourself in the console.
+
 Put this in the email:
 
 1. Your project and its data centre.
@@ -25,6 +27,7 @@ Put this in the email:
 | Rows from one ZCQL SELECT | 300 | [Read in pages](https://github.com/srinathpasupathi/catalyst-crud-quickstart/blob/main/AGENTS.md) |
 | Conditions in one WHERE | [five](https://docs.catalyst.zoho.com/en/cloud-scale/help/zcql/where/) | Filter on a combined column |
 | Requests at the same time | [depends on the component](https://docs.catalyst.zoho.com/en/faq/cloud-scale/component-concurrency-limit-reached/) | Answer 429 or 503 and let the caller try again |
+| Instances of one AppSail app | [5, with 100 requests at once in each](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/) | Ask for more before a launch. Both can be increased |
 | AppSail apps, Slate apps and job pool memory in a project | set for each project | Remove what you no longer use, or ask for more |
 
 These were checked on 25 December 2026. A default can change, and your project can have other values.
