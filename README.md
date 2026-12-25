@@ -34,6 +34,8 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Check sites on a schedule and show a status page | [catalyst-uptime-monitor](https://github.com/srinathpasupathi/catalyst-uptime-monitor) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
 | Turn JSON into a stored PDF with an expiring link | [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api) | Functions, SmartBrowz, Stratus, Data Store | Node.js | Sustained load |
 | Host a FastAPI app | [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) | AppSail, Data Store | Python, FastAPI | Lost connections |
+| Receive forms from a static site | [catalyst-form-backend](https://github.com/srinathpasupathi/catalyst-form-backend) | Functions, Data Store, Mail | Node.js | Sending a real email, and reading the answer with fetch |
+| Share files by a link with an expiry and a download limit | [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share) | Functions, Stratus, Data Store | Node.js | The upload from a browser, which is the first step |
 
 ### Zoho integrations
 
