@@ -37,6 +37,7 @@ The tests in the examples use a fake of Catalyst. Passing tests do not prove tha
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
 - Do not call an environment variable `API_KEY`. The name is reserved.
 - AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- AppSail adds `:443` to the host name in the `Host` header. Drop it before you compare it with a list of allowed hosts.
 - Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function. Answer with 429 or 503 so that the caller tries again, not with 500.
 - SDK errors are often plain objects, not `Error`. Log chosen fields such as `code` and `statusCode`, never the whole error.
 - In the browser, call `await zcAuth.init()` before `isUserAuthenticated()`.

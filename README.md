@@ -15,6 +15,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Start here: the smallest REST API with a database | [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart) | Functions, Data Store | Node.js | The console steps for the table and its permissions |
 | Deploy an Express app, or move your own | [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter) | AppSail, Data Store | Node.js, Express | Whether AppSail sends SIGTERM, and where the logs appear |
 | Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
+| Deploy a Django app, or move your own | [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter) | AppSail, Data Store | Python, Django | PostgreSQL, Windows, and your own domain |
 | Deploy a Spring Boot app, or move your own | [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter) | AppSail, Data Store | Java 17, Spring Boot | Windows, other Java versions, and long uptime |
 | Deploy a Next.js app with a database behind it | [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter) | Slate, Functions, Data Store | Next.js | Custom domains, and the console steps |
 
@@ -64,6 +65,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Run a Telegram bot by webhook | [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot) | Functions, Data Store | Node.js | Anything with the real Telegram |
 | Publish events that people subscribe to in their calendar | [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed) | Functions, Data Store | Node.js | A subscription from a real calendar app |
 | Upload an image once and load it in several sizes | [catalyst-image-resizer](https://github.com/srinathpasupathi/catalyst-image-resizer) | Functions, Stratus | Node.js, WebAssembly | Real phone photos, and a CDN in front |
+| Read RSS and Atom feeds and make one digest a day | [catalyst-feed-digest](https://github.com/srinathpasupathi/catalyst-feed-digest) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a cron made in the console |
 
 ### Zoho integrations
 
@@ -115,6 +117,7 @@ These come from building and testing the examples. They are observations, not do
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
 - Do not call an environment variable `API_KEY`. The name is reserved.
 - AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- AppSail adds `:443` to the host name in the `Host` header. Drop it before you compare it with a list of allowed hosts.
 - Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function. Answer with 429 or 503 so that the caller tries again, not with 500.
 - SDK errors are often plain objects, not `Error`. Log chosen fields such as `code` and `statusCode`, never the whole error.
 - In the browser, call `await zcAuth.init()` before `isUserAuthenticated()`.
