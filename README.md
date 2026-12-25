@@ -43,6 +43,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Make QR codes and printable label sheets | [catalyst-qr-labels](https://github.com/srinathpasupathi/catalyst-qr-labels) | Functions | Node.js | A sheet printed on real labels, and a scan with a phone |
 | Take pictures of web pages you allow | [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api) | Functions, SmartBrowz, Stratus, Cache | Node.js | What the managed browser can reach, so read its limits before you open it to strangers |
 | Record who did what, and notice later changes | [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log) | Functions, Data Store | Node.js | More than 7,000 entries, and removing the App User permission |
+| Convert currencies with daily European Central Bank rates | [catalyst-currency-rates](https://github.com/srinathpasupathi/catalyst-currency-rates) | Functions, Job Scheduling, Data Store | Python | The ECB site being unreachable |
 
 ### Zoho integrations
 
