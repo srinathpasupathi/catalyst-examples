@@ -54,6 +54,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-zoho-creator-pdf](https://github.com/srinathpasupathi/catalyst-zoho-creator-pdf): Turn a Zoho Creator record into a PDF with your own template. Uses Functions, SmartBrowz, Stratus, Data Store. Node.js, Zoho Creator. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-creator-pdf/main/AGENTS.md
 - [catalyst-zoho-analytics-feed](https://github.com/srinathpasupathi/catalyst-zoho-analytics-feed): Feed your own data into Zoho Analytics as CSV. Uses Functions, Data Store. Node.js, Zoho Analytics. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-analytics-feed/main/AGENTS.md
 - [catalyst-zoho-forms-webhook](https://github.com/srinathpasupathi/catalyst-zoho-forms-webhook): Save Zoho Forms entries in your own database. Uses Functions, Data Store. Node.js, Zoho Forms. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-forms-webhook/main/AGENTS.md
+- [catalyst-zoho-inventory-reorder](https://github.com/srinathpasupathi/catalyst-zoho-inventory-reorder): Suggest what to reorder from each supplier, based on Zoho Inventory stock and sales. Uses Functions, Data Store, Job Scheduling, Connections. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-inventory-reorder/main/AGENTS.md
 
 ## Web apps for customers and teams
 
