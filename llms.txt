@@ -24,6 +24,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr): Read receipts and send unclear ones to a person. Uses Functions, Zia, Stratus, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-receipt-ocr/main/AGENTS.md
 - [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export): Export a table to an Excel file in the background. Uses Functions, Job Scheduling, Stratus, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-spreadsheet-export/main/AGENTS.md
 - [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): Collect ideas and votes from visitors. Uses Functions, Data Store, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-feedback-board/main/AGENTS.md
+- [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests): Let people ask for days off and keep every balance right. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-leave-requests/main/AGENTS.md
 
 ## AI and agents
 

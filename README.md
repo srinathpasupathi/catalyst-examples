@@ -30,6 +30,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Export a table to an Excel file in the background | [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | Functions, Job Scheduling, Stratus, Data Store | Node.js | More than 26,000 rows, and opening the file in Excel |
 | Collect ideas and votes from visitors | [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board) | Functions, Data Store, web client hosting | Node.js | Deploying the pages to web client hosting |
+| Let people ask for days off and keep every balance right | [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | Functions, Data Store | Node.js | The page after signing in, and real sign-in |
 
 ### AI and agents
 
