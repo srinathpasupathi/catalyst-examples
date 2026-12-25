@@ -48,6 +48,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Find Zoho CRM records that share a phone number | [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) | Functions, Connections, Data Store | Node.js | Anything with a real Zoho CRM account |
 | Record Stripe payments and refunds once in Zoho Books | [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books) | Functions, Job Scheduling, Data Store, Connections | Node.js | Real Stripe and real Zoho Books |
 | Send website forms to Zoho CRM as leads, without losing or doubling any | [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads) | Functions, Data Store, Connections, Job Scheduling | Node.js, Zoho CRM | A real Zoho CRM account and the Catalyst connection to it; CRM was a stand-in |
+| Alert a Zoho Cliq channel when a Zoho Desk ticket waits too long | [catalyst-zoho-desk-cliq-alerts](https://github.com/srinathpasupathi/catalyst-zoho-desk-cliq-alerts) | Functions, Data Store, Connections, Job Scheduling | Node.js, Zoho Desk, Zoho Cliq | Real Zoho Desk and Zoho Cliq accounts; both were stand-ins |
 
 ### Web apps for customers and teams
 
@@ -264,7 +265,7 @@ These come from building and testing the examples. They are observations, not do
 - That row can be your own, because the SDK sends a request again after a broken connection. Store a random token in the row, read the row back, and compare.
 - "Is Unique" cannot be changed later. Set it when you create the column.
 - After you create a table, clear the App User permissions if only your functions use it.
-- `result` is a reserved column name.
+- `result` and `priority` are reserved column names. If one name in a request to create columns is refused, none of its columns are created.
 - A SELECT returns at most 300 rows by default and does not say that there are more. Always use `LIMIT`.
 - `LIMIT` counts from 1: the second page of 100 is `LIMIT 101,100`.
 - Use `LIMIT` pages with a stable sort for lists that people look at. To go through all rows while some change, use `ROWID > last` and sort by `ROWID`. A later row can have a lower `ROWID`, so do not use it for "newest".

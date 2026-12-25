@@ -63,6 +63,7 @@ If the size or number of files worries you, tell support what you plan. This pag
 - [catalyst-image-resizer](https://github.com/srinathpasupathi/catalyst-image-resizer): private originals, served in a fixed list of sizes
 - [catalyst-invoice-pdf-api](https://github.com/srinathpasupathi/catalyst-invoice-pdf-api): PDFs that are made, stored and linked
 - [catalyst-document-archive](https://github.com/srinathpasupathi/catalyst-document-archive): scans that you can find by their text
+- [catalyst-job-applications](https://github.com/srinathpasupathi/catalyst-job-applications): PDF CVs that only staff can download
 
 Related guides: [PDFs and screenshots](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-generate-pdfs-and-screenshots.md), [CSV and Excel](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-import-and-export-csv-and-excel.md), [Login and roles](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md)
 

@@ -61,6 +61,8 @@ Your own tool pays off when the rules are unusual, or when it has to live inside
 Besides the five in the table:
 
 - [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log): a history that shows later changes
+- [catalyst-asset-tracker](https://github.com/srinathpasupathi/catalyst-asset-tracker): who has which laptop or key, with due dates
+- [catalyst-kanban-board](https://github.com/srinathpasupathi/catalyst-kanban-board): cards that several people edit at the same time
 - [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory): stock and orders
 - [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr): receipts with a review by a person
 

@@ -52,6 +52,7 @@ Numbers like those 30 seconds are defaults. Support can raise soft limits on req
 ## Tested examples
 
 - [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): one function and one table, a first project
+- [catalyst-todo-app](https://github.com/srinathpasupathi/catalyst-todo-app): a page, an API and a table in three short files
 - [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter): an Express server on AppSail
 - [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter): React on Slate with a function behind it
 - [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory): functions, a job and a database in one app

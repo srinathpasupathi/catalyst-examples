@@ -40,6 +40,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): Find Zoho CRM records that share a phone number. Uses Functions, Connections, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-crm-duplicate-phone-check/main/AGENTS.md
 - [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): Record Stripe payments and refunds once in Zoho Books. Uses Functions, Job Scheduling, Data Store, Connections. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-stripe-to-zoho-books/main/AGENTS.md
 - [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads): Send website forms to Zoho CRM as leads, without losing or doubling any. Uses Functions, Data Store, Connections, Job Scheduling. Node.js, Zoho CRM. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-crm-web-leads/main/AGENTS.md
+- [catalyst-zoho-desk-cliq-alerts](https://github.com/srinathpasupathi/catalyst-zoho-desk-cliq-alerts): Alert a Zoho Cliq channel when a Zoho Desk ticket waits too long. Uses Functions, Data Store, Connections, Job Scheduling. Node.js, Zoho Desk, Zoho Cliq. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-desk-cliq-alerts/main/AGENTS.md
 
 ## Web apps for customers and teams
 
@@ -237,7 +238,7 @@ You can run all their tests, and several also have a local version. To deploy on
 - That row can be your own, because the SDK sends a request again after a broken connection. Store a random token in the row, read the row back, and compare.
 - "Is Unique" cannot be changed later. Set it when you create the column.
 - After you create a table, clear the App User permissions if only your functions use it.
-- `result` is a reserved column name.
+- `result` and `priority` are reserved column names. If one name in a request to create columns is refused, none of its columns are created.
 - A SELECT returns at most 300 rows by default and does not say that there are more. Always use `LIMIT`.
 - `LIMIT` counts from 1: the second page of 100 is `LIMIT 101,100`.
 - Use `LIMIT` pages with a stable sort for lists that people look at. To go through all rows while some change, use `ROWID > last` and sort by `ROWID`. A later row can have a lower `ROWID`, so do not use it for "newest".

@@ -58,7 +58,7 @@ The tests in the examples use a fake of Catalyst. Passing tests do not prove tha
 - That row can be your own, because the SDK sends a request again after a broken connection. Store a random token in the row, read the row back, and compare.
 - "Is Unique" cannot be changed later. Set it when you create the column.
 - After you create a table, clear the App User permissions if only your functions use it.
-- `result` is a reserved column name.
+- `result` and `priority` are reserved column names. If one name in a request to create columns is refused, none of its columns are created.
 - A SELECT returns at most 300 rows by default and does not say that there are more. Always use `LIMIT`.
 - `LIMIT` counts from 1: the second page of 100 is `LIMIT 101,100`.
 - Use `LIMIT` pages with a stable sort for lists that people look at. To go through all rows while some change, use `ROWID > last` and sort by `ROWID`. A later row can have a lower `ROWID`, so do not use it for "newest".

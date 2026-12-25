@@ -76,6 +76,7 @@ The number of requests at the same time is a default that depends on the compone
 - [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking): slots, services of different lengths and cancellations
 - [catalyst-form-backend](https://github.com/srinathpasupathi/catalyst-form-backend): the code above, in a form service
 - [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory): stock as a list of numbered changes
+- [catalyst-loyalty-points](https://github.com/srinathpasupathi/catalyst-loyalty-points): points or gift card balances in a ledger
 - [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests): approvals that never use more days than there are
 
 Related guides: [Internal tools](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-an-internal-tool.md), [Webhooks](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md)

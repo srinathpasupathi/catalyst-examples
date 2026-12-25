@@ -75,6 +75,7 @@ Need longer runs or more pool memory? Start with [the page about limits](https:/
 - [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command): answer first, work later
 - [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python): a Python import that continues in the next job
 - [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export): an Excel file made in the background
+- [catalyst-workflow-steps](https://github.com/srinathpasupathi/catalyst-workflow-steps): several steps that wait for an approval and can be undone
 
 No real email was sent in the tests of the first two.
 

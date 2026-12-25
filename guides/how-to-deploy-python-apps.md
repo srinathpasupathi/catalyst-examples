@@ -34,7 +34,7 @@ AppSail forwarded request bodies in chunks, without a `Content-Length` header, o
 
 ## Why does my app work locally but not after the deploy?
 
-Often because of the packages. The CLI uploads the build folder as it is and does not run `pip`. Packages from a Mac or Windows PC can contain compiled code that Linux cannot load, such as `pydantic-core` in FastAPI apps. Ask pip for Linux files:
+Often because of the packages. For AppSail, the CLI uploads the build folder as it is and does not run `pip`. Packages from a Mac or Windows PC can contain compiled code that Linux cannot load, such as `pydantic-core` in FastAPI apps. Ask pip for Linux files:
 
 ```sh
 pip install --platform manylinux2014_x86_64 --implementation cp --python-version 3.13 \
@@ -48,6 +48,22 @@ Other causes:
 - The app starts too slowly. By default, it has [10 seconds](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/) to start listening.
 - A variable is called `API_KEY`. AppSail refuses the name.
 - The app writes to its own disk. Instances come and go, so SQLite files and uploads get lost.
+
+## How do I start with a Python function instead?
+
+Copy [catalyst-python-function-starter](https://github.com/srinathpasupathi/catalyst-python-function-starter). It has a REST API, a scheduled job and one table. Here the CLI does install the packages: it reads `requirements.txt` during the deploy.
+
+Read the request body before every answer, also when you refuse the request. In live tests, error answers sometimes arrived with the right status but without their JSON when the body was left unread. This is from [`main.py`](https://github.com/srinathpasupathi/catalyst-python-function-starter/blob/main/functions/products_api/main.py):
+
+```python
+def handler(request: Request):
+    answer = _answer(request)
+    # Read what is left of the body, also after a refusal and for DELETE.
+    # If a body stays unread, the caller can get the status without the JSON.
+    while request.stream.read(64 * 1024):
+        pass
+    return answer
+```
 
 ## Which database can I use?
 
@@ -67,6 +83,7 @@ Other causes:
 - [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter): a page with a form, and a list of settings to change in your own app
 - [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter): a notes API with a key
 - [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api): stock items and movements
+- [catalyst-python-function-starter](https://github.com/srinathpasupathi/catalyst-python-function-starter): a REST API and a scheduled job as functions
 - [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python): a Python job function for a large file
 
 The official guides for [Flask](https://docs.catalyst.zoho.com/en/serverless/help/appsail/help-guides/python/flask/) and [Django](https://docs.catalyst.zoho.com/en/serverless/help/appsail/help-guides/python/django/) show the steps with the CLI.

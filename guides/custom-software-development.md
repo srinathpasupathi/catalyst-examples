@@ -8,9 +8,9 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 
 | The client asks for | Start from | What to know first |
 |---|---|---|
-| Approvals | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals), [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | The pages after sign-in ran only on a local copy |
+| Approvals | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals), [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests), [catalyst-workflow-steps](https://github.com/srinathpasupathi/catalyst-workflow-steps) for several steps | In the first two, the pages after sign-in ran only on a local copy |
 | A client portal | [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share) for documents, [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) for one workspace per client | Neither is a complete portal. The signed-in parts of the starter ran only against a stand-in |
-| Field service | [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking) for visits, [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) for hours | Routes, parts and work orders are yours to add |
+| Field service | [catalyst-field-service](https://github.com/srinathpasupathi/catalyst-field-service) | Visits, a checklist, parts and a printable report. Not tested on a real phone |
 | Booking | [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking), [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Two people can want the last place at the same moment |
 | Stock and orders | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory), [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) | The first is in Node.js, the second in Python |
 | Quotes | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Records a click and a name. It is not a qualified electronic signature |

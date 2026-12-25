@@ -68,9 +68,13 @@ Your function sets the header, and Catalyst adds it for authorized domains too. 
 
 ### `EXECUTION_TIME_EXCEEDED`
 
-Status 408 from AppSail: the request ran too long. Answer at once and continue in a [job](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/).
+Status 408: the request ran too long. Answer at once and continue in a [job](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/).
 
 ## Why does my function or job fail?
+
+### The right status, but no JSON body
+
+Seen with Python functions that answered `POST`, `PUT` or `DELETE` without reading the request body. Read it before every answer, also when you refuse the request. [`main.py`](https://github.com/srinathpasupathi/catalyst-python-function-starter/blob/main/functions/products_api/main.py) in catalyst-python-function-starter reads the rest in pieces.
 
 ### `Basic I/O execution time exceeded`
 
@@ -120,7 +124,7 @@ No process listens on the port. Read `X_ZOHO_CATALYST_LISTEN_PORT`, listen on `0
 
 ### `pydantic_core._pydantic_core` cannot be imported
 
-The upload has the Mac or Windows build of a package with compiled code. The CLI does not run `pip`. Download Linux builds, as [this README](https://github.com/srinathpasupathi/catalyst-python-mcp-server#readme) shows.
+The AppSail upload has the Mac or Windows build of a package with compiled code. The CLI does not run `pip` for AppSail. Download Linux builds, as [this README](https://github.com/srinathpasupathi/catalyst-python-mcp-server#readme) shows.
 
 ### `HTTP Error: 409 - The given function_name already exists`
 
@@ -150,6 +154,7 @@ If a new package lacks a method, look at its version. On Node 20, npm installs 0
 
 - [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): Data Store errors turned into clear answers
 - [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter): Slate builds and CORS
+- [catalyst-python-function-starter](https://github.com/srinathpasupathi/catalyst-python-function-starter): a Python function that always reads the body
 - [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot): short job names
 
 Related guides: [Move to the new SDK](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/migrate-from-zcatalyst-sdk-node.md), [ZCQL](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/zcql-cheat-sheet.md), [Local tests](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-test-catalyst-code-locally.md)

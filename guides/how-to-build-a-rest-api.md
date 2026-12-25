@@ -76,7 +76,10 @@ If you already have an Express, FastAPI or Spring Boot app, deploy it on [AppSai
 
 - [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): create, read, list, update and delete
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): API keys with rate limits
+- [catalyst-rate-limiter](https://github.com/srinathpasupathi/catalyst-rate-limiter): one file that limits requests per key, user or IP address
+- [catalyst-graphql-api](https://github.com/srinathpasupathi/catalyst-graphql-api): GraphQL over two related tables
 - [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api): the same kind of API in Python on AppSail
+- [catalyst-python-function-starter](https://github.com/srinathpasupathi/catalyst-python-function-starter): create, read, list, update and delete in a Python function
 
 Related guides: [Local tests](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-test-catalyst-code-locally.md), [Login and roles](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md), [Double bookings](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-prevent-double-bookings-and-duplicates.md)
 
