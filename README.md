@@ -51,6 +51,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Record Stripe payments and refunds once in Zoho Books | [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books) | Functions, Job Scheduling, Data Store, Connections | Node.js | Real Stripe and real Zoho Books |
 | Send website forms to Zoho CRM as leads, without losing or doubling any | [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads) | Functions, Data Store, Connections, Job Scheduling | Node.js, Zoho CRM | A real Zoho CRM account and the Catalyst connection to it; CRM was a stand-in |
 | Alert a Zoho Cliq channel when a Zoho Desk ticket waits too long | [catalyst-zoho-desk-cliq-alerts](https://github.com/srinathpasupathi/catalyst-zoho-desk-cliq-alerts) | Functions, Data Store, Connections, Job Scheduling | Node.js, Zoho Desk, Zoho Cliq | Real Zoho Desk and Zoho Cliq accounts; both were stand-ins |
+| Answer a Zoho Cliq slash command from your own database | [catalyst-zoho-cliq-command](https://github.com/srinathpasupathi/catalyst-zoho-cliq-command) | Functions, Data Store | Node.js, Zoho Cliq | Zoho Cliq itself and the Deluge handlers, which were not run |
 
 ### Web apps for customers and teams
 
