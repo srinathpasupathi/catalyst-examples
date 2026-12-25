@@ -59,6 +59,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Answer a Slack command at once and post the result later | [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command) | Functions, Job Scheduling, Data Store | Node.js | Anything with a real Slack workspace |
 | Run a Telegram bot by webhook | [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot) | Functions, Data Store | Node.js | Anything with the real Telegram |
 | Publish events that people subscribe to in their calendar | [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed) | Functions, Data Store | Node.js | A subscription from a real calendar app |
+| Upload an image once and load it in several sizes | [catalyst-image-resizer](https://github.com/srinathpasupathi/catalyst-image-resizer) | Functions, Stratus | Node.js, WebAssembly | Real phone photos, and a CDN in front |
 
 ### Zoho integrations
 
