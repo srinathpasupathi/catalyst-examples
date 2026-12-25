@@ -6,6 +6,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 
 ## Starters
 
+- [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter): Deploy an Express app, or move your own. Uses AppSail, Data Store. Node.js, Express. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-express-starter/main/AGENTS.md
 - [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter): Deploy a Flask app, or move your own. Uses AppSail, Data Store. Python, Flask. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-flask-starter/main/AGENTS.md
 
 ## Business apps

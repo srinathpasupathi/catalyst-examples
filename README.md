@@ -10,6 +10,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 
 | You want to | Example | Catalyst services | Built with | Not tested live |
 |---|---|---|---|---|
+| Deploy an Express app, or move your own | [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter) | AppSail, Data Store | Node.js, Express | Whether AppSail sends SIGTERM, and where the logs appear |
 | Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
 
 ### Business apps
