@@ -94,6 +94,16 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Receive a signed webhook and try again later | [catalyst-webhook-relay/worker.js](https://github.com/srinathpasupathi/catalyst-webhook-relay/blob/main/functions/webhook_worker/worker.js) |
 | A server that keeps running | [catalyst-express-starter/app.js](https://github.com/srinathpasupathi/catalyst-express-starter/blob/main/app/app.js) |
 
+## Guides
+
+- [How do I build a REST API on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md)
+- [How do I deploy a Next.js or React app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-nextjs-and-react.md)
+- [How do I deploy a Django, Flask or FastAPI app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-python-apps.md)
+- [How do I host a remote MCP server on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-host-an-mcp-server.md)
+- [How do I run scheduled and background jobs on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-run-scheduled-and-background-jobs.md)
+- [What is Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md)
+- [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md)
+
 ## Common questions
 
 ### How do I build a REST API with a database on Catalyst by Zoho?
