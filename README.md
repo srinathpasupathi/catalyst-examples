@@ -13,6 +13,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Start here: the smallest REST API with a database | [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart) | Functions, Data Store | Node.js | The console steps for the table and its permissions |
 | Deploy an Express app, or move your own | [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter) | AppSail, Data Store | Node.js, Express | Whether AppSail sends SIGTERM, and where the logs appear |
 | Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
+| Deploy a Spring Boot app, or move your own | [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter) | AppSail, Data Store | Java 17, Spring Boot | Windows, other Java versions, and long uptime |
 
 ### Business apps
 
@@ -55,6 +56,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Send browser push notifications | [catalyst-web-push](https://github.com/srinathpasupathi/catalyst-web-push) | Functions, Job Scheduling, Data Store, web client hosting | Node.js | A message arriving in a real browser, and subscribing in the page |
 | Get an alert when a scheduled job did not run | [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
 | Answer a Slack command at once and post the result later | [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command) | Functions, Job Scheduling, Data Store | Node.js | Anything with a real Slack workspace |
+| Run a Telegram bot by webhook | [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot) | Functions, Data Store | Node.js | Anything with the real Telegram |
 
 ### Zoho integrations
 

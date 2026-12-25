@@ -9,6 +9,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): Start here: the smallest REST API with a database. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-crud-quickstart/main/AGENTS.md
 - [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter): Deploy an Express app, or move your own. Uses AppSail, Data Store. Node.js, Express. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-express-starter/main/AGENTS.md
 - [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter): Deploy a Flask app, or move your own. Uses AppSail, Data Store. Python, Flask. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-flask-starter/main/AGENTS.md
+- [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter): Deploy a Spring Boot app, or move your own. Uses AppSail, Data Store. Java 17, Spring Boot. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-spring-boot-starter/main/AGENTS.md
 
 ## Business apps
 
@@ -45,6 +46,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-web-push](https://github.com/srinathpasupathi/catalyst-web-push): Send browser push notifications. Uses Functions, Job Scheduling, Data Store, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-web-push/main/AGENTS.md
 - [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): Get an alert when a scheduled job did not run. Uses Functions, Job Scheduling, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-cron-heartbeat/main/AGENTS.md
 - [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command): Answer a Slack command at once and post the result later. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-slack-slow-command/main/AGENTS.md
+- [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot): Run a Telegram bot by webhook. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-telegram-bot/main/AGENTS.md
 
 ## Zoho integrations
 
