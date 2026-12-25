@@ -15,6 +15,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter): Deploy a Spring Boot app, or move your own. Uses AppSail, Data Store. Java 17, Spring Boot. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-spring-boot-starter/main/AGENTS.md
 - [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter): Deploy a Next.js app with a database behind it. Uses Slate, Functions, Data Store. Next.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-nextjs-starter/main/AGENTS.md
 - [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter): Deploy a React app built with Vite, with a function as its API. Uses Slate, Functions, Data Store. Node.js, React, Vite. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-react-starter/main/AGENTS.md
+- [catalyst-typescript-starter](https://github.com/srinathpasupathi/catalyst-typescript-starter): Write a function in TypeScript. Uses Functions, Data Store. TypeScript, Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-typescript-starter/main/AGENTS.md
 
 ## Business apps
 
@@ -69,6 +70,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector): Look at incoming webhooks and send them again with curl. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-webhook-inspector/main/AGENTS.md
 - [catalyst-coupon-codes](https://github.com/srinathpasupathi/catalyst-coupon-codes): Create, check and redeem coupon codes. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-coupon-codes/main/AGENTS.md
 - [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot): Answer Discord slash commands and send reminders. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-discord-bot/main/AGENTS.md
+- [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs): Start long work from an API and ask for its progress. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-background-jobs/main/AGENTS.md
 - [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup): Collect newsletter signups with a confirmation email. Uses Functions, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-newsletter-signup/main/AGENTS.md
 
 ## Zoho integrations

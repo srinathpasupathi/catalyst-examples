@@ -19,6 +19,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Deploy a Spring Boot app, or move your own | [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter) | AppSail, Data Store | Java 17, Spring Boot | Windows, other Java versions, and long uptime |
 | Deploy a Next.js app with a database behind it | [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter) | Slate, Functions, Data Store | Next.js | Custom domains, and the console steps |
 | Deploy a React app built with Vite, with a function as its API | [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter) | Slate, Functions, Data Store | Node.js, React, Vite | The page calling the function across the two addresses |
+| Write a function in TypeScript | [catalyst-typescript-starter](https://github.com/srinathpasupathi/catalyst-typescript-starter) | Functions, Data Store | TypeScript, Node.js | The table made by hand in the console |
 
 ### Business apps
 
@@ -79,6 +80,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Look at incoming webhooks and send them again with curl | [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector) | Functions, Job Scheduling, Data Store | Node.js | Events from a real webhook provider |
 | Create, check and redeem coupon codes | [catalyst-coupon-codes](https://github.com/srinathpasupathi/catalyst-coupon-codes) | Functions, Data Store | Node.js | A popular code under load for a longer time |
 | Answer Discord slash commands and send reminders | [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot) | Functions, Job Scheduling, Data Store | Node.js | The real Discord: the test used a stand-in |
+| Start long work from an API and ask for its progress | [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs) | Functions, Job Scheduling, Data Store | Node.js | A cron made in the console |
 | Collect newsletter signups with a confirmation email | [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup) | Functions, Data Store, Mail | Node.js | Sending real email |
 
 ### Zoho integrations
