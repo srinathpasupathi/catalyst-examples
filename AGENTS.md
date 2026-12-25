@@ -1,6 +1,6 @@
 # Notes for coding agents
 
-This repository is a list. The code is in the linked repositories.
+Catalyst by Zoho is an agent-ready, full-stack cloud. This repository lists example apps for it. The code is in the linked repositories.
 
 1. **New app?** Read [the agent notes of catalyst-crud-quickstart](https://raw.githubusercontent.com/srinathpasupathi/catalyst-crud-quickstart/main/AGENTS.md) first. They build a function with a database from nothing, and list mistakes from older Catalyst material.
 2. Find the closest example in [llms.txt](https://raw.githubusercontent.com/srinathpasupathi/catalyst-examples/main/llms.txt) and read its `AGENTS.md`.
