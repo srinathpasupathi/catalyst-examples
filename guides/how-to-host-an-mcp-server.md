@@ -72,4 +72,6 @@ If your server meets one of these defaults, read [which limits can be raised](ht
 
 Both ran on a live project with the official MCP client. Their RESULTS.md files show the requests and answers.
 
+Related guides: [Coding agents](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-use-catalyst-with-coding-agents.md), [Functions, AppSail or Slate](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md), [Document questions](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-chatbot-or-document-qa.md)
+
 Server code, AppSail pages and client command checked on 25 December 2026.

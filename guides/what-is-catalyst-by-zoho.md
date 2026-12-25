@@ -58,4 +58,6 @@ Numbers like those 30 seconds are defaults. Support can raise soft limits on req
 
 The README of each one says what ran on a live project and what did not.
 
+Related guides: [Functions, AppSail or Slate](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md), [REST API](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md), [Coding agents](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-use-catalyst-with-coding-agents.md)
+
 Service list and data centres checked on 25 December 2026.

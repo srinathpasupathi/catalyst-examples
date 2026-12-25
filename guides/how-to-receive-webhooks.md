@@ -63,4 +63,6 @@ Point it at an inspector first. catalyst-webhook-inspector stores each request w
 
 They were tested with made-up events and stand-ins, not with the real Stripe or Telegram.
 
+Related guides: [Scheduled jobs](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-run-scheduled-and-background-jobs.md), [Zoho CRM and Books](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-extend-zoho-crm-and-books.md), [Chat bots](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-slack-telegram-and-discord-bots.md)
+
 Signature code and Signals pages checked on 25 December 2026.

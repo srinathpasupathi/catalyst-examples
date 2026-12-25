@@ -44,7 +44,7 @@ It names the files, gives a point to stop, and leaves the choice of project and 
 - A `SELECT` has a `LIMIT`, and the code reads further pages.
 - Two requests at once cannot both win. Look for an insert into a unique column, not a search before a save.
 - Only checked values go into a ZCQL string.
-- Errors are logged with chosen fields. Request headers hold credentials.
+- Errors are logged with chosen fields, such as code and message, never as a whole object.
 - `catalyst-config.json` with real values is ignored by Git.
 
 Then ask the agent for the evidence: the test output, and the answers to a wrong key, a wrong input and a repeated request on the deployed URL. Tests against a fake do not prove that a deploy works.
@@ -64,5 +64,7 @@ Do not let one work alone on Production data, on payments, or on access rules th
 - [catalyst-agent-memory](https://github.com/srinathpasupathi/catalyst-agent-memory): notes that last between sessions
 
 The code of these examples was tested. Their prompts and client setups were not tested with each agent.
+
+Related guides: [Local tests](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-test-catalyst-code-locally.md), [MCP server](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-host-an-mcp-server.md), [REST API](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md)
 
 Plugin, MCP and CLI pages checked on 25 December 2026.

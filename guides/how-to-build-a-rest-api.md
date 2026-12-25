@@ -78,4 +78,6 @@ If you already have an Express, FastAPI or Spring Boot app, deploy it on [AppSai
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): API keys with rate limits
 - [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api): the same kind of API in Python on AppSail
 
+Related guides: [Local tests](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-test-catalyst-code-locally.md), [Login and roles](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md), [Double bookings](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-prevent-double-bookings-and-duplicates.md)
+
 Code and documentation links checked on 25 December 2026.

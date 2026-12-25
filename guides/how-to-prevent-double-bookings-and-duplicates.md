@@ -78,4 +78,6 @@ The number of requests at the same time is a default that depends on the compone
 - [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory): stock as a list of numbered changes
 - [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests): approvals that never use more days than there are
 
+Related guides: [Internal tools](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-an-internal-tool.md), [Webhooks](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md)
+
 Column rules and measurements checked on 25 December 2026.

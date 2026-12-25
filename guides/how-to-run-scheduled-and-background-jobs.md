@@ -78,4 +78,6 @@ Need longer runs or more pool memory? Start with [the page about limits](https:/
 
 No real email was sent in the tests of the first two.
 
+Related guides: [Email](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-send-email.md), [CSV and Excel](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-import-and-export-csv-and-excel.md), [Webhooks](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md)
+
 Job Scheduling pages and the sample checked on 25 December 2026.

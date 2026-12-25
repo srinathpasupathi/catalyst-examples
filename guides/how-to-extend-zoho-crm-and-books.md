@@ -59,4 +59,6 @@ Custom code on Catalyst makes sense when you need your own tables, background jo
 
 The Catalyst side of all three ran live with stand-ins for CRM, Books and Stripe. Try them with a test organization before you use real records.
 
+Related guides: [Webhooks](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-receive-webhooks.md), [Double bookings](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-prevent-double-bookings-and-duplicates.md), [Internal tools](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-an-internal-tool.md)
+
 Event lists and data centre notes checked on 25 December 2026.

@@ -71,4 +71,6 @@ Other causes:
 
 The official guides for [Flask](https://docs.catalyst.zoho.com/en/serverless/help/appsail/help-guides/python/flask/) and [Django](https://docs.catalyst.zoho.com/en/serverless/help/appsail/help-guides/python/django/) show the steps with the CLI.
 
+Related guides: [Functions, AppSail or Slate](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md), [CSV and Excel](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-import-and-export-csv-and-excel.md), [Scheduled jobs](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-run-scheduled-and-background-jobs.md)
+
 Runtimes and commands checked on 25 December 2026.

@@ -56,12 +56,14 @@ The number of apps in a project has a default too. You can [ask for more](https:
 
 - An Express or Spring Boot server that also serves the front end belongs on [AppSail](https://docs.catalyst.zoho.com/en/serverless/help/appsail/introduction/). Then there is one address and no CORS.
 - A few plain HTML files next to your functions can use [web client hosting](https://docs.catalyst.zoho.com/en/cloud-scale/help/web-client-hosting/introduction/), without a build.
-- If your app depends on Server Actions, ISR or image optimization, test those first. The starter does not use them, and the Slate help pages that I read do not describe them.
+- If your app depends on Server Actions, ISR or image optimization, test those first. The starter does not use them, and the Slate pages linked here do not describe them.
 
 ## Tested examples
 
 - [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter): a guestbook with a rendered page, a route handler and a database
 - [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter): React, Vite and React Router with a function as the API
 - [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter): React with workspaces and roles. Its sign-in was not tested live
+
+Related guides: [Functions, AppSail or Slate](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md), [REST API](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md), [Login and roles](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md)
 
 Slate pages and both configurations checked on 25 December 2026.

@@ -49,7 +49,7 @@ Yes. Remember two things:
 
 ## Does the Catalyst SDK work in all of them?
 
-In functions and in AppSail with a managed runtime, yes. In a container image on AppSail, [the documentation says no](https://docs.catalyst.zoho.com/en/serverless/help/appsail/implement-catalyst-sdk/). For a Next.js server on Slate, I found no page that promises it. The tested example therefore calls a function with a secret key.
+In functions and in AppSail with a managed runtime, yes. In a container image on AppSail, [the documentation says no](https://docs.catalyst.zoho.com/en/serverless/help/appsail/implement-catalyst-sdk/). For a Next.js server on Slate, the linked pages do not promise it. The tested example therefore calls a function with a secret key.
 
 ## When does none of the three fit?
 
@@ -62,5 +62,7 @@ In functions and in AppSail with a managed runtime, yes. In a container image on
 - Functions: [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart), [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat)
 - AppSail: [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter), [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter), [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter)
 - Slate with a function: [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter), [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter)
+
+Related guides: [Python apps](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-python-apps.md), [Next.js and React](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-deploy-nextjs-and-react.md), [Scheduled jobs](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-run-scheduled-and-background-jobs.md)
 
 Comparison checked against the linked pages on 25 December 2026.
