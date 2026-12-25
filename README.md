@@ -15,6 +15,8 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Submit, approve and reject expenses with an audit trail | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals) | Functions, Data Store, Authentication, web client hosting | Node.js | Everything after sign-in, which is the main path |
 | Tickets, replies and internal notes | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk) | Functions, Data Store, Authentication, web client hosting | Node.js | Sign-in, and isolation between real customers |
 | Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
+| Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
+| Export a table to an Excel file in the background | [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | Functions, Job Scheduling, Stratus, Data Store | Node.js | More than 26,000 rows, and opening the file in Excel |
 
 ### AI and agents
 
