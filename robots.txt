@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://srinathpasupathi.github.io/catalyst-examples/sitemap.xml

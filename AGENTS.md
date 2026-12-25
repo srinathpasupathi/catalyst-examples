@@ -40,6 +40,8 @@ The tests in the examples use a fake of Catalyst. Passing tests do not prove tha
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
 - The key for the function folder in `catalyst.json` is `source`. Routes follow directly after the function URL, without `/execute`.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- Send your own keys in a header such as `x-api-key`. In a test, `Authorization: Bearer` got a 401 from Catalyst before the function ran.
+- The query does not arrive exactly as it was sent: a repeated key arrives once, and `%20` becomes `+`. Put values that must stay exact into the body.
 - Do not call an environment variable `API_KEY`. The name is reserved.
 - AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
 - AppSail adds `:443` to the host name in the `Host` header. Drop it before you compare it with a list of allowed hosts.

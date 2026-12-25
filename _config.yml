@@ -1,0 +1,6 @@
+title: Catalyst by Zoho examples
+description: Small, complete example apps for Catalyst by Zoho, with tests, setup steps and notes for coding agents. Not official Zoho products.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+exclude: [AGENTS.md]
