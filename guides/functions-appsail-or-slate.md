@@ -13,8 +13,8 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 | Code structure | A handler that Catalyst defines | Your own server, listening on a port | The framework's own |
 | Starts from a schedule | Yes, as a job function | Yes, as the target of a job | No page describes it |
 | Time for one request | [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) by default, for Advanced I/O | [30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/) by default | Not stated on the linked page |
-| Packages | Uploaded with the function | Uploaded with the app | Installed during the build |
-| What you are billed for | [Calls to the function](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/) | Time that instances run | Not stated on the pages that are linked here |
+| Packages | Node.js: uploaded with the function. Python: installed by the CLI from `requirements.txt` during the deploy | Uploaded with the app | Installed during the build |
+| What you are billed for | [Execution time, by memory size](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/) | [Time that instances run, by memory size](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/) | Not stated on the pages that are linked here |
 
 A default is a starting value. [This page](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md) explains how to ask for a higher one.
 

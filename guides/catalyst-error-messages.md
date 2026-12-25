@@ -48,7 +48,7 @@ Status 400. In the test, the query named a table that does not exist. Check the 
 
 ### `TOO_MANY_REQUESTS`, or `Concurrency limit reached for the feature FUNCTIONS`
 
-Status 429. Too many calls ran at the same moment for the current limit of the project. Try again with a short, growing pause. With [`FUNCTIONS`](https://docs.catalyst.zoho.com/en/faq/serverless/functions-concurrency/) in the message, the calls to your function were too many. With [`COMPONENT`](https://docs.catalyst.zoho.com/en/faq/cloud-scale/component-concurrency-limit-reached/), it was Data Store or NoSQL. Before a launch, [ask for a higher limit](https://docs.catalyst.zoho.com/en/faq/general/raise-concurrency-or-rate-limit/).
+Status 429. Too many calls ran at the same moment for the current limit of the project. Try again with a short, growing pause. With [`FUNCTIONS`](https://docs.catalyst.zoho.com/en/faq/serverless/functions-concurrency/) in the message, the calls to your function were too many. With [`COMPONENT`](https://docs.catalyst.zoho.com/en/faq/cloud-scale/component-concurrency-limit-reached/), it was Data Store or NoSQL. The limit for functions is lower in Development than in Production. Before a launch, [ask for a higher limit](https://docs.catalyst.zoho.com/en/faq/general/raise-concurrency-or-rate-limit/), and name the project ID, the environment and the data centre.
 
 ### `Number of API requests exceeded the threshold limit`
 

@@ -63,7 +63,7 @@ If your server meets one of these defaults, read [which limits can be raised](ht
 - **You must know which person did what.** A shared token cannot tell. Use OAuth with one account per person.
 - **Your clients only support OAuth sign-in.** The starter does not offer it.
 - **You need search by meaning.** The starter only matches words.
-- **You want an agent to use existing Zoho apps.** Look at [Zoho MCP](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) before you write tools for them.
+- **You want an agent to use existing Zoho apps.** Look at [Zoho MCP](https://www.zoho.com/mcp/) before you write tools for them.
 
 ## Tested examples
 

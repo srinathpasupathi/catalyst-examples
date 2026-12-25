@@ -41,7 +41,7 @@ From [`store.js`](https://github.com/srinathpasupathi/catalyst-crud-quickstart/b
       const products = rows.map((row) => toProduct(row[TABLE]));
 ```
 
-The 300 rows in that comment are the default. You can also try a query in the [ZCQL console](https://docs.catalyst.zoho.com/en/cloud-scale/help/zcql/zcql-console/). To insert one row from code, `table.insertRow(row)` avoids quoting.
+By default, that is: 300 rows is a starting value, and not a fixed limit. You can also try a query in the [ZCQL console](https://docs.catalyst.zoho.com/en/cloud-scale/help/zcql/zcql-console/). To insert one row from code, `table.insertRow(row)` avoids quoting.
 
 ## How do I escape a value?
 

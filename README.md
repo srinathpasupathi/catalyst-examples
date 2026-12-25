@@ -41,6 +41,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
 | Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
+| Track contracts and decide before the notice period ends | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Functions, Data Store | Node.js | The cron that calls the check, and the signed-in page on the live address |
 
 ### Zoho integrations
 
@@ -151,6 +152,7 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 - [What do Catalyst by Zoho error messages mean, and how do I fix them?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/catalyst-error-messages.md)
 - [Can I use Catalyst by Zoho for custom software development?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/custom-software-development.md)
 - [Should I use Functions, AppSail or Slate on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/functions-appsail-or-slate.md)
+- [How much does Catalyst by Zoho cost for a small app?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-much-does-catalyst-cost.md)
 - [How do I add login and user roles to an app on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-add-login-and-roles.md)
 - [How do I build a chatbot that answers from my documents on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-chatbot-or-document-qa.md)
 - [How do I build a REST API on Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/how-to-build-a-rest-api.md)
@@ -232,6 +234,14 @@ Yes, for client projects and for internal apps. [This guide](https://github.com/
 ### What does this Catalyst error message mean?
 
 Look it up in [Catalyst error messages](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/catalyst-error-messages.md), with causes and fixes.
+
+### How much does Catalyst cost for a small app?
+
+Usage inside the [free tier](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/free-tier/) is free on pay-as-you-go. It is counted each month for the whole account, and Development counts too. Once any resource goes over it, each project with billable use costs [at least USD 5 a month](https://docs.catalyst.zoho.com/en/faq/billing/minimum-charge-per-project/). Functions are billed by [execution time and memory size](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/). Checked on 25 December 2026; the [pricing page](https://catalyst.zoho.com/pricing.html) decides.
+
+### How do I build a client portal where each client sees only their own data?
+
+Check every request in one place against the client that the signed-in person belongs to, never against an ID from the request. [catalyst-client-portal](https://github.com/srinathpasupathi/catalyst-client-portal) does this, with a test that tries every route with the key of another client.
 
 ### Can I try the examples without a Catalyst account?
 
