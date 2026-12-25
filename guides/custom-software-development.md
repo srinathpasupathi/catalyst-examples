@@ -17,6 +17,7 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 | Quotes | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Records a click and a name. It is not a qualified electronic signature |
 | Hiring | [catalyst-job-applications](https://github.com/srinathpasupathi/catalyst-job-applications) | A careers page, stages, notes and CVs. It does not score people |
 | An asset register | [catalyst-asset-tracker](https://github.com/srinathpasupathi/catalyst-asset-tracker) | Check-out, return, due dates and QR labels. One person per asset |
+| Contract dates | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Notice periods and decisions. It sends no messages |
 | A support desk | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk), [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Tickets, and help articles. Real customer sign-in was not tested in the first |
 | Reporting | [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports), [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | A summary by email, or an .xlsx file. No real email was sent in the tests |
 | Integration between systems | [catalyst-webhook-relay](https://github.com/srinathpasupathi/catalyst-webhook-relay), [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python) | Retries for events, and checks for files |
@@ -26,7 +27,7 @@ The README of each repository says what ran live, what ran only on a local copy,
 ## How does a project go from an example to delivery?
 
 1. **Try it locally.** Run the tests and, where the README offers one, the local copy with sample data.
-2. **Agree on the differences.** Write down the fields, roles, rules and emails that must change, and what stays out.
+2. **Agree on the differences.** Write down what must change, and what stays out.
 3. **Deploy to [Development](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/development-environment/).** Create the tables and settings that the README lists.
 4. **Let the client test there.** Use invented records. The documentation says that Development should not stand in for Production permanently.
 5. **Promote to Production.** The [first deployment](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/initial-deployment/) takes everything. In [later ones](https://docs.catalyst.zoho.com/en/deployment-and-billing/environments/subsequent-deployment/) you choose the changes and review the differences.
@@ -50,11 +51,11 @@ If you host several clients in your own account, you get one bill. The console s
 - The domain and the sender address for email.
 - [Budgets](https://docs.catalyst.zoho.com/en/faq/billing/usage-per-function-and-billing-api/) with an email alert to the client.
 - One export of the data that somebody has opened.
-- The known gaps: what was not tested, and which licences apply. The examples here use the MIT licence.
+- The known gaps and the licences. The examples here use the MIT licence.
 
 ## How do I estimate the cost for a client?
 
-Do not quote a platform cost from memory. Follow the [official steps](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/):
+Follow the [official steps](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/):
 
 1. List the services the app uses, and the calls, storage and emails you expect in a month.
 2. Look up each unit price on the [pricing page](https://catalyst.zoho.com/pricing.html), and subtract the [free tier](https://docs.catalyst.zoho.com/en/deployment-and-billing/billing/free-tier/).
@@ -73,7 +74,7 @@ Custom code fits when the rule itself is unusual, when several systems must agre
 
 ## How does a coding agent fit in?
 
-Each example has a `PROMPT.md` with a prompt to paste, and an `AGENTS.md` with the commands and rules for that repository. Give the agent the closest example and your list of differences. Ask it to keep the existing tests and to add one for each new rule.
+Each example has a `PROMPT.md` with a prompt to paste, and an `AGENTS.md` with the commands and rules for that repository. Give the agent the closest example and your list of differences. Ask for a test for each new rule.
 
 You still review the access checks, run the tests, and look at the app as two different users. Never paste client data or secrets into a prompt.
 

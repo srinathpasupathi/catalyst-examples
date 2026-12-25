@@ -1,10 +1,10 @@
 # How much does Catalyst by Zoho cost for a small app?
 
-A small app on Catalyst by Zoho can cost nothing while its use stays inside the monthly free tier of the pay-as-you-go model. Once you pass the free amount of one resource, each project with billable activity costs at least USD 5 for that month. The official pricing page decides, not this guide.
+A small app on Catalyst by Zoho can cost nothing while its use stays inside the monthly free tier of the pay-as-you-go model. Once you pass the free amount of one resource, each project with billable activity costs at least USD 5 for that month. The official [pricing page](https://catalyst.zoho.com/pricing.html) decides, not this guide.
 
 I work on Catalyst at Zoho. This guide is my own and not official documentation.
 
-All figures come from the linked official pages and were checked on 25 December 2026. Look at the [pricing page](https://catalyst.zoho.com/pricing.html) before you decide.
+All figures come from the linked official pages and were checked on 25 December 2026.
 
 ## What do I pay for?
 
@@ -31,17 +31,17 @@ A function with 128 MB that runs for one second uses 0.125 GB-seconds, so 25,000
 
 ## What is the minimum charge?
 
-After you pass the free amount of any resource, [every project with a billable action](https://docs.catalyst.zoho.com/en/faq/billing/minimum-charge-per-project/) is billed at least USD 5 for the month. That includes projects with little use. Only completely empty projects are exempt. What is left of the free tier is then subtracted.
+After you pass the free amount of any resource, [every project with a billable action](https://docs.catalyst.zoho.com/en/faq/billing/minimum-charge-per-project/) is billed at least USD 5 for the month. Only completely empty projects are exempt. What is left of the free tier is then subtracted.
 
 ## Does testing cost money?
 
-It can. [Development counts](https://docs.catalyst.zoho.com/en/faq/billing/development-environment-billing/) toward the free tier and the bill in the same way as Production.
+It can. [Development counts](https://docs.catalyst.zoho.com/en/faq/billing/development-environment-billing/) toward the free tier and the bill like Production.
 
 ## How do I estimate my own app?
 
 Follow the [official steps](https://docs.catalyst.zoho.com/en/faq/billing/estimate-monthly-cost/):
 
-1. List what one user action does, for example one function call, two reads and one insert.
+1. List what one user action does, for example one call and one insert.
 2. Multiply by the actions you expect in a month.
 3. Subtract the free amounts, and look up the price of the rest.
 4. After a month, compare with **Forecast** under **Settings > Billing > Overview**.
@@ -52,14 +52,14 @@ Create a [budget](https://docs.catalyst.zoho.com/en/deployment-and-billing/billi
 
 ## What makes a small app expensive by accident?
 
-- **Old test projects.** Each can carry the minimum charge. Delete those you do not need.
+- **Old test projects.** Each can carry the minimum charge.
 - **A schedule that runs too often.** A job every minute runs about 43,000 times in a month.
 - **More memory than needed.** Twice the memory costs twice as much per second.
 - **Waiting inside a function.** A slow external service is paid as execution time.
-- **Endless retries.** Give each task a highest number of attempts.
+- **Endless retries.** Limit the attempts.
 - **An AppSail app that is called now and then.** By default, an instance stays [active for 5 minutes](https://docs.catalyst.zoho.com/en/serverless/help/appsail/appsail-basics/), even for one request.
 
-Technical [limits](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md) are a separate topic. They are defaults, and no price list.
+Technical [limits](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md) are defaults and a separate topic.
 
 ## Tested examples
 

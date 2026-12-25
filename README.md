@@ -41,6 +41,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
 | Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
+| Show sales figures on a dashboard with charts and tables | [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard) | Functions, Data Store | Node.js | A real shop system over weeks, screen readers, and Production |
 | Track contracts and decide before the notice period ends | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Functions, Data Store | Node.js | The cron that calls the check, and the signed-in page on the live address |
 
 ### Zoho integrations
