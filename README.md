@@ -39,6 +39,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Host a remote MCP server | [catalyst-mcp-server-starter](https://github.com/srinathpasupathi/catalyst-mcp-server-starter) | AppSail, Data Store | Node.js | Claude Code and Cursor as clients. A client built with the MCP SDK was used |
 | Sort support messages with Claude and fall back to a person | [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage) | Functions, Data Store | Node.js, Claude API | The call to Claude |
 | Answer questions from your own documents, with checked citations | [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa) | Functions, Data Store, Authentication, web client hosting | Node.js, Claude API | The call to Claude, and sign-in |
+| Scan documents and find them by the words in them | [catalyst-document-archive](https://github.com/srinathpasupathi/catalyst-document-archive) | Functions, Data Store, Stratus, Zia OCR | Node.js | Real paper scans, handwriting, and more than 3,000 documents |
 
 ### APIs and building blocks
 
