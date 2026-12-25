@@ -10,6 +10,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter): Deploy an Express app, or move your own. Uses AppSail, Data Store. Node.js, Express. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-express-starter/main/AGENTS.md
 - [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter): Deploy a Flask app, or move your own. Uses AppSail, Data Store. Python, Flask. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-flask-starter/main/AGENTS.md
 - [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter): Deploy a Spring Boot app, or move your own. Uses AppSail, Data Store. Java 17, Spring Boot. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-spring-boot-starter/main/AGENTS.md
+- [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter): Deploy a Next.js app with a database behind it. Uses Slate, Functions, Data Store. Next.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-nextjs-starter/main/AGENTS.md
 
 ## Business apps
 
@@ -47,11 +48,13 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): Get an alert when a scheduled job did not run. Uses Functions, Job Scheduling, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-cron-heartbeat/main/AGENTS.md
 - [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command): Answer a Slack command at once and post the result later. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-slack-slow-command/main/AGENTS.md
 - [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot): Run a Telegram bot by webhook. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-telegram-bot/main/AGENTS.md
+- [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed): Publish events that people subscribe to in their calendar. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-calendar-feed/main/AGENTS.md
 
 ## Zoho integrations
 
 - [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): Call Zoho APIs with a valid access token. Uses Functions, Connections, Cache, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-token-service/main/AGENTS.md
 - [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): Find Zoho CRM records that share a phone number. Uses Functions, Connections, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-crm-duplicate-phone-check/main/AGENTS.md
+- [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): Record Stripe payments and refunds once in Zoho Books. Uses Functions, Job Scheduling, Data Store, Connections. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-stripe-to-zoho-books/main/AGENTS.md
 
 ## Good to know
 

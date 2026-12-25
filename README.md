@@ -14,6 +14,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Deploy an Express app, or move your own | [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter) | AppSail, Data Store | Node.js, Express | Whether AppSail sends SIGTERM, and where the logs appear |
 | Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
 | Deploy a Spring Boot app, or move your own | [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter) | AppSail, Data Store | Java 17, Spring Boot | Windows, other Java versions, and long uptime |
+| Deploy a Next.js app with a database behind it | [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter) | Slate, Functions, Data Store | Next.js | Custom domains, and the console steps |
 
 ### Business apps
 
@@ -57,6 +58,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Get an alert when a scheduled job did not run | [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
 | Answer a Slack command at once and post the result later | [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command) | Functions, Job Scheduling, Data Store | Node.js | Anything with a real Slack workspace |
 | Run a Telegram bot by webhook | [catalyst-telegram-bot](https://github.com/srinathpasupathi/catalyst-telegram-bot) | Functions, Data Store | Node.js | Anything with the real Telegram |
+| Publish events that people subscribe to in their calendar | [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed) | Functions, Data Store | Node.js | A subscription from a real calendar app |
 
 ### Zoho integrations
 
@@ -64,6 +66,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 |---|---|---|---|---|
 | Call Zoho APIs with a valid access token | [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service) | Functions, Connections, Cache, Data Store | Node.js | Anything with a real Zoho account |
 | Find Zoho CRM records that share a phone number | [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) | Functions, Connections, Data Store | Node.js | Anything with a real Zoho CRM account |
+| Record Stripe payments and refunds once in Zoho Books | [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books) | Functions, Job Scheduling, Data Store, Connections | Node.js | Real Stripe and real Zoho Books |
 
 ## How they were tested
 
