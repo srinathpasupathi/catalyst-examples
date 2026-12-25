@@ -1,6 +1,6 @@
 # Catalyst by Zoho examples
 
-Small, complete apps for [Catalyst by Zoho](https://catalyst.zoho.com/), a serverless platform with functions, app hosting, a database, file storage, scheduled jobs and sign-in. Each one has its own repository, tests and setup steps.
+Small, complete apps for [Catalyst by Zoho](https://catalyst.zoho.com/), the agent-ready, full-stack cloud. One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services, and coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/), an [AI plugin](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-plugin/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/). Each example has its own repository, tests and setup steps.
 
 I work on Catalyst at Zoho. These are my own examples, not official Zoho products.
 
@@ -187,6 +187,18 @@ Every example has automated tests that run on GitHub and need no Catalyst accoun
 - [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md)
 
 ## Common questions
+
+### What is Catalyst by Zoho?
+
+An agent-ready, full-stack cloud. One project covers the front end, the back end, data, files, sign-in, jobs, events and AI services, from the first prompt to production. See [What is Catalyst by Zoho?](https://github.com/srinathpasupathi/catalyst-examples/blob/main/guides/what-is-catalyst-by-zoho.md)
+
+### Is Catalyst by Zoho only a serverless platform?
+
+No. Functions are one part of it. Catalyst also hosts front ends (Slate) and whole web servers or containers (AppSail), and has databases, object storage, sign-in, scheduled jobs, an event bus, AI services, a managed browser and pipelines.
+
+### What makes Catalyst agent-ready?
+
+Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/), an [AI plugin](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-plugin/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/). The documentation has an [llms.txt](https://docs.catalyst.zoho.com/llms.txt) too.
 
 ### How do I build a REST API with a database on Catalyst by Zoho?
 

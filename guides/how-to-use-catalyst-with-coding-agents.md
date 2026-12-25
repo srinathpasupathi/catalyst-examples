@@ -1,6 +1,6 @@
 # How do I use Catalyst by Zoho with Claude Code, Codex or Cursor?
 
-To build on Catalyst by Zoho with a coding agent, start from a tested example and let the agent read its `AGENTS.md` before it writes code. Give it the current documentation page for each service, and connect the Catalyst AI Plugin or MCP server if it should work in the console. Approve the project and every deploy yourself.
+Catalyst by Zoho is an agent-ready, full-stack cloud. To build on it with a coding agent, start from a tested example and let the agent read its `AGENTS.md` before it writes code. Give it the current documentation page for each service, and connect the Catalyst AI Plugin or MCP server if it should work in the console. Approve the project and every deploy yourself.
 
 I work on Catalyst at Zoho. This guide is my own and not official documentation.
 
@@ -17,6 +17,7 @@ Older articles matter here. The previous Node.js SDK is [deprecated since 1 Octo
 
 ## Which tools can I connect?
 
+- **Agent skills:** the [skills](https://catalyst.zoho.com/catalyst-agent-skills.html) teach an agent which Catalyst service to use and how.
 - **Claude Code and Codex:** the [Catalyst AI Plugin](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-plugin/install-catalyst-ai-plugin/) brings skill files and an MCP server.
 - **Cursor:** add the [Dynamic MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/connect-catalyst-mcp/dynamic-mcp/connect-dynamic-mcp-cursor/) in its settings.
 - **Every agent with a terminal:** the Catalyst CLI has a [non-interactive mode](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/ni-commands/), switched on with `-ni`. It stops with an error when an answer is missing, instead of waiting.

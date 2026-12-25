@@ -1,8 +1,24 @@
 # What is Catalyst by Zoho?
 
-Catalyst by Zoho is a cloud platform for building and hosting web apps, APIs and background jobs without managing servers. It combines serverless functions, app hosting, front-end hosting, a relational database, object storage, scheduled jobs and user sign-in in one project. You write functions in Java, Node.js or Python, and can run other languages from a container image.
+Catalyst by Zoho is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, object storage, user sign-in, scheduled jobs, events and AI services, so a web app can go from the first prompt to production in one place. Coding agents can work with it through agent skills, an MCP server and a CLI mode made for them.
 
 I work on Catalyst at Zoho. This guide is my own and not official documentation.
+
+## Is Catalyst only a serverless platform?
+
+No. Functions are one part of it. Catalyst also hosts front ends and whole web servers or containers, and has databases, file storage, sign-in, jobs, an event bus, AI services, a managed browser and delivery pipelines. You can use one service or build the full stack in one project.
+
+## What makes Catalyst agent-ready?
+
+| For coding agents | What it does |
+|---|---|
+| [Agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html) | Teach an agent which service to use and how to write code for it |
+| [Catalyst MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) | Lets an agent work with your Catalyst projects from the coding tool |
+| [Catalyst AI Plugin](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-plugin/overview/) | Brings the skills and the MCP server together |
+| [CLI for agents](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/) | Takes every answer from the command, and stops with an error instead of waiting for input |
+| [Documentation for models](https://docs.catalyst.zoho.com/en/ai-toolkit/context-serve/) | `llms.txt` files, and pages as Markdown |
+
+These tools can change a real project, so begin in the Development environment and approve each deploy yourself.
 
 ## Which services does Catalyst include?
 
@@ -12,12 +28,18 @@ I work on Catalyst at Zoho. This guide is my own and not official documentation.
 | A whole web server | [AppSail](https://docs.catalyst.zoho.com/en/serverless/help/appsail/introduction/) | Hosts Java, Node.js and Python apps, or a container image |
 | A front end | [Slate](https://docs.catalyst.zoho.com/en/slate/help/introduction/) | Builds and hosts Next.js, React, Angular, Vue and other frameworks |
 | Tables | [Data Store](https://docs.catalyst.zoho.com/en/cloud-scale/help/data-store/introduction/) | Relational database, queried with [ZCQL](https://docs.catalyst.zoho.com/en/cloud-scale/help/zcql/introduction/) |
+| Documents without fixed columns | [NoSQL](https://docs.catalyst.zoho.com/en/cloud-scale/help/nosql/introduction/) | Database for data with a flexible structure |
 | Files | [Stratus](https://docs.catalyst.zoho.com/en/cloud-scale/help/stratus/introduction/) | Stores objects in buckets |
 | Users | [Authentication](https://docs.catalyst.zoho.com/en/cloud-scale/help/authentication/introduction/) | Sign-in, user accounts and roles |
 | Timed or background work | [Job Scheduling](https://docs.catalyst.zoho.com/en/job-scheduling/getting-started/introduction/) | Queues jobs and starts them on a schedule |
 | Events between apps | [Signals](https://docs.catalyst.zoho.com/en/signals/getting-started/introduction/) | Event bus with Zoho, Catalyst and custom publishers |
+| Ready-made AI | [Zia Services](https://docs.catalyst.zoho.com/en/zia-services/) | Text recognition and other trained models |
+| Your own models | [QuickML](https://docs.catalyst.zoho.com/en/quickml/) | Builds machine learning pipelines without code |
+| A browser in the cloud | [SmartBrowz](https://docs.catalyst.zoho.com/en/smartbrowz/) | Headless browser, PDFs and screenshots |
+| Delivery | [Pipelines](https://docs.catalyst.zoho.com/en/pipelines/) | Builds, tests and deploys your code |
+| Logs and monitoring | [DevOps](https://docs.catalyst.zoho.com/en/devops/) | Logs, metrics and alerts |
 
-The [documentation home page](https://docs.catalyst.zoho.com/en/) lists more, including Zia Services for text recognition and SmartBrowz for a browser that your code controls.
+The [documentation home page](https://docs.catalyst.zoho.com/en/) has the full list. Some features are missing in some data centres.
 
 ## Which programming languages can I use?
 
@@ -27,11 +49,10 @@ New JavaScript code should use the modular `@zcatalyst/*` packages. The older No
 
 ## Who is Catalyst a good fit for?
 
+- **People who build with coding agents** such as Claude, Codex or Cursor.
 - **Teams that already use Zoho apps.** [Connections](https://docs.catalyst.zoho.com/en/cloud-scale/help/connections/introduction/) handles the access tokens for Zoho CRM, Zoho Books, Zoho Desk and others.
 - **Small teams that want one project** for the API, the database, the files and the front end.
 - **Developers with an existing Express, Flask, Django or Spring Boot app** that needs a host.
-- **People who build with coding agents.** The command line has a [mode without questions](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/), made for agents.
-
 You sign in with a Zoho account.
 
 ## Where does a Catalyst project run?

@@ -26,7 +26,7 @@ From [`functions/slack_command/verify.js`](https://github.com/srinathpasupathi/c
 
 Use the bytes as they arrived. If you parse the body and write it again, a changed space is enough to break the signature. The Discord example has the same kind of file for its public key.
 
-## Is a serverless function quick enough for 3 seconds?
+## Is a function quick enough for 3 seconds?
 
 It was in the tests of 25 December 2026, in the Development environment. The deferred answer of the Discord example took at most 146 ms over 30 requests, and 643 to 776 ms as the first request after a deploy. The way from the chat service to the function was not part of that measurement.
 
