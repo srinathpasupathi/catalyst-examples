@@ -56,12 +56,12 @@ The tests in the examples use a fake of Catalyst. Passing tests do not prove tha
 - "Is Unique" cannot be changed later. Set it when you create the column.
 - After you create a table, clear the App User permissions if only your functions use it.
 - `result` is a reserved column name.
-- A SELECT returns at most 300 rows and does not say that there are more. Always use `LIMIT`.
+- A SELECT returns at most 300 rows by default and does not say that there are more. Always use `LIMIT`.
 - `LIMIT` counts from 1: the second page of 100 is `LIMIT 101,100`.
 - Use `LIMIT` pages with a stable sort for lists that people look at. To go through all rows while some change, use `ROWID > last` and sort by `ROWID`. A later row can have a lower `ROWID`, so do not use it for "newest".
 - Rows come back wrapped in the table name, as in `row.Products.sku`. Numbers come back as text, and a Boolean can be the text `"false"`. Keep `ROWID` as text.
 - `LIKE` uses `*`, not `%`. Store and search text in one Unicode form, for example with `normalize("NFC")`, or some accented words are not found.
 - `=` ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
-- There are no bound parameters. Let only checked values into a query, and use at most five WHERE conditions.
+- There are no bound parameters. Let only checked values into a query, and use at most five WHERE conditions, which is the default.
 - Check the length of text yourself before you store it.
 - For a missing row, `getRow` gives `null` and `updateRow` gives `undefined`, but `deleteRow` fails with `INVALID_ID`. A missing table fails with `INVALID_ID` too.
