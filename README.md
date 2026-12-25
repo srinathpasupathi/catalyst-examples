@@ -18,6 +18,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Deploy a Django app, or move your own | [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter) | AppSail, Data Store | Python, Django | PostgreSQL, Windows, and your own domain |
 | Deploy a Spring Boot app, or move your own | [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter) | AppSail, Data Store | Java 17, Spring Boot | Windows, other Java versions, and long uptime |
 | Deploy a Next.js app with a database behind it | [catalyst-nextjs-starter](https://github.com/srinathpasupathi/catalyst-nextjs-starter) | Slate, Functions, Data Store | Next.js | Custom domains, and the console steps |
+| Deploy a React app built with Vite, with a function as its API | [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter) | Slate, Functions, Data Store | Node.js, React, Vite | The page calling the function across the two addresses |
 
 ### Business apps
 
@@ -72,6 +73,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Receive webhooks and deliver them with retries, a dead-letter list and replay | [catalyst-webhook-relay](https://github.com/srinathpasupathi/catalyst-webhook-relay) | Functions, Job Scheduling, Data Store | Node.js | Real senders, and more than 100 waiting events |
 | Email a daily or weekly report from a table, once per period | [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a run started by a cron |
 | Count page views on a small website without storing who came | [catalyst-page-analytics](https://github.com/srinathpasupathi/catalyst-page-analytics) | Functions, Job Scheduling, Data Store | Node.js | The hourly cron, and browsers other than Chrome |
+| Look at incoming webhooks and send them again with curl | [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector) | Functions, Job Scheduling, Data Store | Node.js | Events from a real webhook provider |
 
 ### Zoho integrations
 
@@ -122,6 +124,10 @@ With one function and one Data Store table. [catalyst-crud-quickstart](https://g
 ### Can I deploy Express, Django, Flask, FastAPI or Spring Boot?
 
 Yes, on AppSail. See [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter), [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter), [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter), [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) and [catalyst-spring-boot-starter](https://github.com/srinathpasupathi/catalyst-spring-boot-starter). Django's ORM does not work with Data Store.
+
+### Can I deploy a React app built with Vite?
+
+Yes, on Slate. See [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter). Reloading a page such as `/tips/123` works without extra settings.
 
 ### Can I deploy Next.js?
 
