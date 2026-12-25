@@ -21,24 +21,37 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Deploy a React app built with Vite, with a function as its API | [catalyst-react-starter](https://github.com/srinathpasupathi/catalyst-react-starter) | Slate, Functions, Data Store | Node.js, React, Vite | The page calling the function across the two addresses |
 | Write a function in TypeScript | [catalyst-typescript-starter](https://github.com/srinathpasupathi/catalyst-typescript-starter) | Functions, Data Store | TypeScript, Node.js | The table made by hand in the console |
 
-### Business apps
+### Custom business software
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Tickets, replies and internal notes | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk) | Functions, Data Store, Authentication, web client hosting | Node.js | Sign-in, and isolation between real customers |
+| Submit, approve and reject expenses with an audit trail | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals) | Functions, Data Store, Authentication, web client hosting | Node.js | Everything after sign-in, which is the main path |
+| Let people ask for days off and keep every balance right | [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | Functions, Data Store | Node.js | The page after signing in, and real sign-in |
+| Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
+| Send quotes that customers accept or decline online | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Functions, Data Store | Node.js | Real phones, and the CSV in Excel |
+| Sell stock without overselling | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory) | Functions, Job Scheduling, Data Store | Node.js | A process killed half way, orders with several products |
+| Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
+| Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
+| Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
+
+### Zoho integrations
+
+| You want to | Example | Catalyst services | Built with | Not tested live |
+|---|---|---|---|---|
+| Call Zoho APIs with a valid access token | [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service) | Functions, Connections, Cache, Data Store | Node.js | Anything with a real Zoho account |
+| Find Zoho CRM records that share a phone number | [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) | Functions, Connections, Data Store | Node.js | Anything with a real Zoho CRM account |
+| Record Stripe payments and refunds once in Zoho Books | [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books) | Functions, Job Scheduling, Data Store, Connections | Node.js | Real Stripe and real Zoho Books |
+
+### Web apps for customers and teams
 
 | You want to | Example | Catalyst services | Built with | Not tested live |
 |---|---|---|---|---|
 | Take bookings without double booking | [catalyst-appointment-booking](https://github.com/srinathpasupathi/catalyst-appointment-booking) | Functions, Data Store, web client hosting | Node.js | More than 14 bookings at once |
-| Sell stock without overselling | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory) | Functions, Job Scheduling, Data Store | Node.js | A process killed half way, orders with several products |
-| Submit, approve and reject expenses with an audit trail | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals) | Functions, Data Store, Authentication, web client hosting | Node.js | Everything after sign-in, which is the main path |
-| Tickets, replies and internal notes | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk) | Functions, Data Store, Authentication, web client hosting | Node.js | Sign-in, and isolation between real customers |
-| Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
-| Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Export a table to an Excel file in the background | [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export) | Functions, Job Scheduling, Stratus, Data Store | Node.js | More than 26,000 rows, and opening the file in Excel |
 | Collect ideas and votes from visitors | [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board) | Functions, Data Store, web client hosting | Node.js | Deploying the pages to web client hosting |
-| Let people ask for days off and keep every balance right | [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | Functions, Data Store | Node.js | The page after signing in, and real sign-in |
 | Run surveys with one-time invitations, totals and CSV export | [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey) | Functions, Data Store | Node.js | Opening the CSV in a spreadsheet program |
-| Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
-| Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
 | Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
-| Send quotes that customers accept or decline online | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Functions, Data Store | Node.js | Real phones, and the CSV in Excel |
 | Publish a help centre that search engines and AI assistants can read | [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Functions, Data Store | Node.js | More than 300 articles, and the editor page on a live project |
 
 ### AI and agents
@@ -85,14 +98,6 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Answer Discord slash commands and send reminders | [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot) | Functions, Job Scheduling, Data Store | Node.js | The real Discord: the test used a stand-in |
 | Start long work from an API and ask for its progress | [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs) | Functions, Job Scheduling, Data Store | Node.js | A cron made in the console |
 | Collect newsletter signups with a confirmation email | [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup) | Functions, Data Store, Mail | Node.js | Sending real email |
-
-### Zoho integrations
-
-| You want to | Example | Catalyst services | Built with | Not tested live |
-|---|---|---|---|---|
-| Call Zoho APIs with a valid access token | [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service) | Functions, Connections, Cache, Data Store | Node.js | Anything with a real Zoho account |
-| Find Zoho CRM records that share a phone number | [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check) | Functions, Connections, Data Store | Node.js | Anything with a real Zoho CRM account |
-| Record Stripe payments and refunds once in Zoho Books | [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books) | Functions, Job Scheduling, Data Store, Connections | Node.js | Real Stripe and real Zoho Books |
 
 ## How they were tested
 
