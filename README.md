@@ -58,6 +58,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Remind customers of open Zoho Books invoices, once for each step | [catalyst-zoho-books-payment-reminders](https://github.com/srinathpasupathi/catalyst-zoho-books-payment-reminders) | Functions, Data Store, Mail, Connections, Job Scheduling | Node.js, Zoho Books | A real Zoho Books organization, its Catalyst connection and a real email; Books was a stand-in |
 | Answer a Zoho Cliq slash command from your own database | [catalyst-zoho-cliq-command](https://github.com/srinathpasupathi/catalyst-zoho-cliq-command) | Functions, Data Store | Node.js, Zoho Cliq | Zoho Cliq itself and the Deluge handlers, which were not run |
 | Turn a Zoho Creator record into a PDF with your own template | [catalyst-zoho-creator-pdf](https://github.com/srinathpasupathi/catalyst-zoho-creator-pdf) | Functions, SmartBrowz, Stratus, Data Store | Node.js, Zoho Creator | Zoho Creator itself and the Deluge scripts, which were not run |
+| Feed your own data into Zoho Analytics as CSV | [catalyst-zoho-analytics-feed](https://github.com/srinathpasupathi/catalyst-zoho-analytics-feed) | Functions, Data Store | Node.js, Zoho Analytics | An import by Zoho Analytics itself; the feed was checked with a script |
 
 ### Web apps for customers and teams
 
