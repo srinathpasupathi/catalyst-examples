@@ -54,6 +54,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Convert currencies with daily European Central Bank rates | [catalyst-currency-rates](https://github.com/srinathpasupathi/catalyst-currency-rates) | Functions, Job Scheduling, Data Store | Python | The ECB site being unreachable |
 | Send browser push notifications | [catalyst-web-push](https://github.com/srinathpasupathi/catalyst-web-push) | Functions, Job Scheduling, Data Store, web client hosting | Node.js | A message arriving in a real browser, and subscribing in the page |
 | Get an alert when a scheduled job did not run | [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email |
+| Answer a Slack command at once and post the result later | [catalyst-slack-slow-command](https://github.com/srinathpasupathi/catalyst-slack-slow-command) | Functions, Job Scheduling, Data Store | Node.js | Anything with a real Slack workspace |
 
 ### Zoho integrations
 
