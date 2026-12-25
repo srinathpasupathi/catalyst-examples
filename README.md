@@ -38,6 +38,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | You want to | Example | Catalyst services | Built with | Not tested live |
 |---|---|---|---|---|
 | Host a remote MCP server | [catalyst-mcp-server-starter](https://github.com/srinathpasupathi/catalyst-mcp-server-starter) | AppSail, Data Store | Node.js | Claude Code and Cursor as clients. A client built with the MCP SDK was used |
+| Give coding agents a memory that lasts between sessions | [catalyst-agent-memory](https://github.com/srinathpasupathi/catalyst-agent-memory) | AppSail, Data Store | Node.js, MCP | Claude Code, Codex and Cursor as clients |
 | Sort support messages with Claude and fall back to a person | [catalyst-ai-support-triage](https://github.com/srinathpasupathi/catalyst-ai-support-triage) | Functions, Data Store | Node.js, Claude API | The call to Claude |
 | Answer questions from your own documents, with checked citations | [catalyst-docs-qa](https://github.com/srinathpasupathi/catalyst-docs-qa) | Functions, Data Store, Authentication, web client hosting | Node.js, Claude API | The call to Claude, and sign-in |
 | Scan documents and find them by the words in them | [catalyst-document-archive](https://github.com/srinathpasupathi/catalyst-document-archive) | Functions, Data Store, Stratus, Zia OCR | Node.js | Real paper scans, handwriting, and more than 3,000 documents |
@@ -133,7 +134,7 @@ These come from building and testing the examples. They are observations, not do
 - `LIMIT` counts from 1: the second page of 100 is `LIMIT 101,100`.
 - Use `LIMIT` pages with a stable sort for lists that people look at. To go through all rows while some change, use `ROWID > last` and sort by `ROWID`. A later row can have a lower `ROWID`, so do not use it for "newest".
 - Rows come back wrapped in the table name, as in `row.Products.sku`. Numbers come back as text, and a Boolean can be the text `"false"`. Keep `ROWID` as text.
-- `LIKE` uses `*`, not `%`.
+- `LIKE` uses `*`, not `%`. Store and search text in one Unicode form, for example with `normalize("NFC")`, or some accented words are not found.
 - `=` ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
 - There are no bound parameters. Let only checked values into a query, and use at most five WHERE conditions.
 - Check the length of text yourself before you store it.
