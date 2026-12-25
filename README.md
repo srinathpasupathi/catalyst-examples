@@ -75,6 +75,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Email a daily or weekly report from a table, once per period | [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports) | Functions, Job Scheduling, Data Store, Mail | Node.js | Sending a real email, and a run started by a cron |
 | Count page views on a small website without storing who came | [catalyst-page-analytics](https://github.com/srinathpasupathi/catalyst-page-analytics) | Functions, Job Scheduling, Data Store | Node.js | The hourly cron, and browsers other than Chrome |
 | Look at incoming webhooks and send them again with curl | [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector) | Functions, Job Scheduling, Data Store | Node.js | Events from a real webhook provider |
+| Answer Discord slash commands and send reminders | [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot) | Functions, Job Scheduling, Data Store | Node.js | The real Discord: the test used a stand-in |
 
 ### Zoho integrations
 
@@ -179,6 +180,7 @@ These come from building and testing the examples. They are observations, not do
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
 - The key for the function folder in `catalyst.json` is `source`. Routes follow directly after the function URL, without `/execute`.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- A `job_name` has 1 to 20 characters. If you build it from an ID, use only a part of the ID.
 - Send your own keys in a header such as `x-api-key`. In a test, `Authorization: Bearer` got a 401 from Catalyst before the function ran.
 - The query does not arrive exactly as it was sent: a repeated key arrives once, and `%20` becomes `+`. Put values that must stay exact into the body.
 - Do not call an environment variable `API_KEY`. The name is reserved.

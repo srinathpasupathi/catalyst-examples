@@ -65,6 +65,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports): Email a daily or weekly report from a table, once per period. Uses Functions, Job Scheduling, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-scheduled-reports/main/AGENTS.md
 - [catalyst-page-analytics](https://github.com/srinathpasupathi/catalyst-page-analytics): Count page views on a small website without storing who came. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-page-analytics/main/AGENTS.md
 - [catalyst-webhook-inspector](https://github.com/srinathpasupathi/catalyst-webhook-inspector): Look at incoming webhooks and send them again with curl. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-webhook-inspector/main/AGENTS.md
+- [catalyst-discord-bot](https://github.com/srinathpasupathi/catalyst-discord-bot): Answer Discord slash commands and send reminders. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-discord-bot/main/AGENTS.md
 
 ## Zoho integrations
 
@@ -154,6 +155,7 @@ You can run all their tests, and several also have a local version. To deploy on
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
 - The key for the function folder in `catalyst.json` is `source`. Routes follow directly after the function URL, without `/execute`.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
+- A `job_name` has 1 to 20 characters. If you build it from an ID, use only a part of the ID.
 - Send your own keys in a header such as `x-api-key`. In a test, `Authorization: Bearer` got a 401 from Catalyst before the function ran.
 - The query does not arrive exactly as it was sent: a repeated key arrives once, and `%20` becomes `+`. Put values that must stay exact into the body.
 - Do not call an environment variable `API_KEY`. The name is reserved.
