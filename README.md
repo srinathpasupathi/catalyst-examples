@@ -40,6 +40,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Share files by a link with an expiry and a download limit | [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share) | Functions, Stratus, Data Store | Node.js | The upload from a browser, which is the first step |
 | Import a large CSV file and resume if time runs out | [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python) | Functions, Job Scheduling, Stratus, Data Store | Python | A job cut off at the time limit, and the curl commands with a real token |
 | Make QR codes and printable label sheets | [catalyst-qr-labels](https://github.com/srinathpasupathi/catalyst-qr-labels) | Functions | Node.js | A sheet printed on real labels, and a scan with a phone |
+| Take pictures of web pages you allow | [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api) | Functions, SmartBrowz, Stratus, Cache | Node.js | What the managed browser can reach, so read its limits before you open it to strangers |
 
 ### Zoho integrations
 

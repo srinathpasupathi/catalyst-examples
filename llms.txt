@@ -32,6 +32,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share): Share files by a link with an expiry and a download limit. Uses Functions, Stratus, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-file-share/main/AGENTS.md
 - [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python): Import a large CSV file and resume if time runs out. Uses Functions, Job Scheduling, Stratus, Data Store. Python. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-csv-import-python/main/AGENTS.md
 - [catalyst-qr-labels](https://github.com/srinathpasupathi/catalyst-qr-labels): Make QR codes and printable label sheets. Uses Functions. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-qr-labels/main/AGENTS.md
+- [catalyst-screenshot-api](https://github.com/srinathpasupathi/catalyst-screenshot-api): Take pictures of web pages you allow. Uses Functions, SmartBrowz, Stratus, Cache. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-screenshot-api/main/AGENTS.md
 
 ## Zoho integrations
 
