@@ -38,6 +38,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard): Show sales figures on a dashboard with charts and tables. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-sales-dashboard/main/AGENTS.md
 - [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals): Track contracts and decide before the notice period ends. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-contract-renewals/main/AGENTS.md
 - [catalyst-training-tracker](https://github.com/srinathpasupathi/catalyst-training-tracker): Track employee trainings and when they must be repeated. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-training-tracker/main/AGENTS.md
+- [catalyst-visitor-log](https://github.com/srinathpasupathi/catalyst-visitor-log): Sign office visitors in and out, and see who is in the building. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-visitor-log/main/AGENTS.md
 
 ## Zoho integrations
 

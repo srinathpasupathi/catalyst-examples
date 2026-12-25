@@ -44,6 +44,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Show sales figures on a dashboard with charts and tables | [catalyst-sales-dashboard](https://github.com/srinathpasupathi/catalyst-sales-dashboard) | Functions, Data Store | Node.js | A real shop system over weeks, screen readers, and Production |
 | Track contracts and decide before the notice period ends | [catalyst-contract-renewals](https://github.com/srinathpasupathi/catalyst-contract-renewals) | Functions, Data Store | Node.js | The cron that calls the check, and the signed-in page on the live address |
 | Track employee trainings and when they must be repeated | [catalyst-training-tracker](https://github.com/srinathpasupathi/catalyst-training-tracker) | Functions, Data Store | Node.js | The signed-in page on the live address, real phones, and a real screen reader |
+| Sign office visitors in and out, and see who is in the building | [catalyst-visitor-log](https://github.com/srinathpasupathi/catalyst-visitor-log) | Functions, Data Store | Node.js | The signed-in page on the live address, printing on paper, and a scheduler calling the clean-up |
 
 ### Zoho integrations
 
