@@ -54,6 +54,7 @@ Custom code on Catalyst makes sense when you need your own tables, background jo
 ## Tested examples
 
 - [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): finds CRM records that share a phone number in different formats
+- [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads): stores a website form, then sends it to CRM as a lead or a note
 - [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): records Stripe payments and refunds in Books
 - [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): Connections, and a fallback for an existing refresh token
 

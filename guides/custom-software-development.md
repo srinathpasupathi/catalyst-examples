@@ -39,7 +39,7 @@ My advice is to create the project in an account that belongs to the client, and
 
 The reason is the hand-over. Only the current Super Admin can [pass on an account](https://docs.catalyst.zoho.com/en/faq/general/take-ownership-of-projects/). A single project can move by export and import, but its data is not included.
 
-If you host several clients in your own account, you get one bill. The console shows the [usage of each project](https://docs.catalyst.zoho.com/en/faq/billing/billing-usage/), and you divide the cost yourself.
+If you host several clients in your own account, you get one bill. The console shows [usage per project](https://docs.catalyst.zoho.com/en/faq/billing/billing-usage/), and you divide the cost yourself.
 
 ## What belongs in the hand-over?
 
@@ -48,7 +48,7 @@ If you host several clients in your own account, you get one bill. The console s
 - A list of tables, buckets, schedules, connections and environment variable names. Give the secret values separately, and replace them after the hand-over.
 - The domain and the sender address for email.
 - [Budgets](https://docs.catalyst.zoho.com/en/faq/billing/usage-per-function-and-billing-api/) with an email alert to the client.
-- How to export the data, and one export that somebody has opened.
+- One export of the data that somebody has opened.
 - The known gaps: what was not tested, and which licences apply. The examples here use the MIT licence.
 
 ## How do I estimate the cost for a client?

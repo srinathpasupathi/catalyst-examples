@@ -32,6 +32,10 @@ Status 403, although it has nothing to do with permissions. The insert has no va
 
 Code `INVALID_OPERATION`. By default, a table takes two unique Var Char columns. None of the columns in the refused call are created, so send the others again. Put two values into one unique column, such as `event:email`, or ask support for more.
 
+### `Column name cannot contain reserved keywords`
+
+A column has a reserved name, such as `priority` or `result`. Choose another one, such as `ticket_priority`. If a request creates several columns and one name is refused, none of them are created.
+
 ### `ZCQL CANNOT HAVE MORE THAN 300 ROWS in LIMIT`
 
 By default, one query returns up to [300 rows](https://docs.catalyst.zoho.com/en/cloud-scale/help/zcql/select/). Read in pages, with `LIMIT 1,300`, then `LIMIT 301,300`. The first row is number 1.

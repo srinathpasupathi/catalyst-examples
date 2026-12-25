@@ -26,6 +26,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 
 | You want to | Example | Catalyst services | Built with | Not tested live |
 |---|---|---|---|---|
+| Give clients a portal for projects, documents and approvals | [catalyst-client-portal](https://github.com/srinathpasupathi/catalyst-client-portal) | Functions, Data Store, Stratus | Node.js | The upload from a browser to the bucket, and the signed-in pages on the live address |
 | Plan repair visits and let technicians report from the phone | [catalyst-field-service](https://github.com/srinathpasupathi/catalyst-field-service) | Functions, Data Store | Node.js | A real phone with bad reception, a printed report, and the signed-in page on the live address |
 | Tickets, replies and internal notes | [catalyst-helpdesk](https://github.com/srinathpasupathi/catalyst-helpdesk) | Functions, Data Store, Authentication, web client hosting | Node.js | Sign-in, and isolation between real customers |
 | Submit, approve and reject expenses with an audit trail | [catalyst-expense-approvals](https://github.com/srinathpasupathi/catalyst-expense-approvals) | Functions, Data Store, Authentication, web client hosting | Node.js | Everything after sign-in, which is the main path |
