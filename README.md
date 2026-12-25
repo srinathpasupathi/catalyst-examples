@@ -30,6 +30,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Let people ask for days off and keep every balance right | [catalyst-leave-requests](https://github.com/srinathpasupathi/catalyst-leave-requests) | Functions, Data Store | Node.js | The page after signing in, and real sign-in |
 | Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
 | Send quotes that customers accept or decline online | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Functions, Data Store | Node.js | Real phones, and the CSV in Excel |
+| Publish open jobs and track applicants | [catalyst-job-applications](https://github.com/srinathpasupathi/catalyst-job-applications) | Functions, Data Store, Stratus | Node.js | A connection that breaks during a write, and very large numbers of uploads at once |
 | Sell stock without overselling | [catalyst-order-inventory](https://github.com/srinathpasupathi/catalyst-order-inventory) | Functions, Job Scheduling, Data Store | Node.js | A process killed half way, orders with several products |
 | Read receipts and send unclear ones to a person | [catalyst-receipt-ocr](https://github.com/srinathpasupathi/catalyst-receipt-ocr) | Functions, Zia, Stratus, Data Store | Node.js | Photos of real paper receipts |
 | Start a multi-tenant web app with workspaces and roles | [catalyst-saas-starter](https://github.com/srinathpasupathi/catalyst-saas-starter) | Functions, Data Store, Authentication, Slate | Node.js, React | Everything after sign-in, including tenant isolation with real users |
@@ -53,6 +54,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Run surveys with one-time invitations, totals and CSV export | [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey) | Functions, Data Store | Node.js | Opening the CSV in a spreadsheet program |
 | Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
 | Publish a help centre that search engines and AI assistants can read | [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Functions, Data Store | Node.js | More than 300 articles, and the editor page on a live project |
+| Keep loyalty points in a ledger for a shop | [catalyst-loyalty-points](https://github.com/srinathpasupathi/catalyst-loyalty-points) | Functions, Data Store | Node.js | The staff page as a deployed web client |
 
 ### AI and agents
 
