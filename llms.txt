@@ -39,6 +39,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-zoho-token-service](https://github.com/srinathpasupathi/catalyst-zoho-token-service): Call Zoho APIs with a valid access token. Uses Functions, Connections, Cache, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-token-service/main/AGENTS.md
 - [catalyst-crm-duplicate-phone-check](https://github.com/srinathpasupathi/catalyst-crm-duplicate-phone-check): Find Zoho CRM records that share a phone number. Uses Functions, Connections, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-crm-duplicate-phone-check/main/AGENTS.md
 - [catalyst-stripe-to-zoho-books](https://github.com/srinathpasupathi/catalyst-stripe-to-zoho-books): Record Stripe payments and refunds once in Zoho Books. Uses Functions, Job Scheduling, Data Store, Connections. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-stripe-to-zoho-books/main/AGENTS.md
+- [catalyst-zoho-crm-web-leads](https://github.com/srinathpasupathi/catalyst-zoho-crm-web-leads): Send website forms to Zoho CRM as leads, without losing or doubling any. Uses Functions, Data Store, Connections, Job Scheduling. Node.js, Zoho CRM. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-zoho-crm-web-leads/main/AGENTS.md
 
 ## Web apps for customers and teams
 
