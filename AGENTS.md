@@ -13,4 +13,6 @@ This repository is a list. The code is in the linked repositories. Read `llms.tx
 - `=` in ZCQL ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
 - AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- Do not call an environment variable `API_KEY`. The name is reserved.
+- For a missing row, `getRow` gives `null` and `updateRow` gives `undefined`, but `deleteRow` fails with `INVALID_ID`. A missing table fails with `INVALID_ID` too.
 - Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function.

@@ -10,6 +10,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 
 | You want to | Example | Catalyst services | Built with | Not tested live |
 |---|---|---|---|---|
+| Start here: the smallest REST API with a database | [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart) | Functions, Data Store | Node.js | The console steps for the table and its permissions |
 | Deploy an Express app, or move your own | [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter) | AppSail, Data Store | Node.js, Express | Whether AppSail sends SIGTERM, and where the logs appear |
 | Deploy a Flask app, or move your own | [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter) | AppSail, Data Store | Python, Flask | Windows, and long uptime |
 
@@ -85,6 +86,8 @@ These come from building and testing the examples. They are observations, not do
 - `=` in ZCQL ignores upper and lower case, but a unique column does not. Put keys that people type into one case.
 - `catalyst deploy` replaces the environment variables of a function with the ones in `catalyst-config.json`.
 - AppSail passes request bodies on without `Content-Length`, so count the bytes as they arrive.
+- Do not call an environment variable `API_KEY`. The name is reserved.
+- For a missing row, `getRow` gives `null` and `updateRow` gives `undefined`, but `deleteRow` fails with `INVALID_ID`. A missing table fails with `INVALID_ID` too.
 - Catalyst can answer 429 when many requests arrive at once, also to SDK calls inside a function.
 
 ## Something wrong?
