@@ -54,6 +54,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Collect ideas and votes from visitors | [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board) | Functions, Data Store, web client hosting | Node.js | Deploying the pages to web client hosting |
 | Run surveys with one-time invitations, totals and CSV export | [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey) | Functions, Data Store | Node.js | Opening the CSV in a spreadsheet program |
 | Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
+| Run a small team board with cards and columns | [catalyst-kanban-board](https://github.com/srinathpasupathi/catalyst-kanban-board) | Functions, Data Store | Node.js | Dragging with a real finger, screen readers, and several hundred cards |
 | Publish a help centre that search engines and AI assistants can read | [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Functions, Data Store | Node.js | More than 300 articles, and the editor page on a live project |
 | Keep loyalty points in a ledger for a shop | [catalyst-loyalty-points](https://github.com/srinathpasupathi/catalyst-loyalty-points) | Functions, Data Store | Node.js | The staff page as a deployed web client |
 | Build a to-do app with lists, due dates and undo | [catalyst-todo-app](https://github.com/srinathpasupathi/catalyst-todo-app) | Functions, Data Store | Node.js | Typing the key into the hosted page, and screen readers |
@@ -103,6 +104,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Start long work from an API and ask for its progress | [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs) | Functions, Job Scheduling, Data Store | Node.js | A cron made in the console |
 | Collect newsletter signups with a confirmation email | [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup) | Functions, Data Store, Mail | Node.js | Sending real email |
 | Offer a GraphQL API over related tables | [catalyst-graphql-api](https://github.com/srinathpasupathi/catalyst-graphql-api) | Functions, Data Store | Node.js | Tables with many thousands of rows |
+| Limit requests per key, user or address in your own function | [catalyst-rate-limiter](https://github.com/srinathpasupathi/catalyst-rate-limiter) | Functions, Data Store, Cache | Node.js | IPv6 callers, sustained load, and API Gateway in front |
 
 ## How they were tested
 
@@ -235,6 +237,7 @@ These come from building and testing the examples. They are observations, not do
 
 - Use the modular `@zcatalyst/*` packages (1.x) on Node.js 22 or later, with the function stack `node24`. On Node 20, npm quietly installs an old 0.0.x version.
 - Await `zcAuth.init(req, { scope })` in every request, or `zcAuth.init(context, { scope })` in a job. Always pass the scope, and pass the app to the service class: `new Datastore(app)`.
+- `catalyst deploy` replaces a function of the same name in the project without a warning. Rename one if two examples use the same function name.
 - A job function ends with `context.closeWithSuccess()` or `context.closeWithFailure()`.
 - Run `npm ci` in the function folder before you deploy. The CLI uploads `node_modules`, and installs packages itself only if that folder is missing.
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.

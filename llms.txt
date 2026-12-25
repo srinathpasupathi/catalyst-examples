@@ -44,6 +44,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-feedback-board](https://github.com/srinathpasupathi/catalyst-feedback-board): Collect ideas and votes from visitors. Uses Functions, Data Store, web client hosting. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-feedback-board/main/AGENTS.md
 - [catalyst-survey](https://github.com/srinathpasupathi/catalyst-survey): Run surveys with one-time invitations, totals and CSV export. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-survey/main/AGENTS.md
 - [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets): Register people for an event and check QR tickets at the door. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-event-tickets/main/AGENTS.md
+- [catalyst-kanban-board](https://github.com/srinathpasupathi/catalyst-kanban-board): Run a small team board with cards and columns. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-kanban-board/main/AGENTS.md
 - [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base): Publish a help centre that search engines and AI assistants can read. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-knowledge-base/main/AGENTS.md
 - [catalyst-loyalty-points](https://github.com/srinathpasupathi/catalyst-loyalty-points): Keep loyalty points in a ledger for a shop. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-loyalty-points/main/AGENTS.md
 - [catalyst-todo-app](https://github.com/srinathpasupathi/catalyst-todo-app): Build a to-do app with lists, due dates and undo. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-todo-app/main/AGENTS.md
@@ -89,6 +90,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-background-jobs](https://github.com/srinathpasupathi/catalyst-background-jobs): Start long work from an API and ask for its progress. Uses Functions, Job Scheduling, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-background-jobs/main/AGENTS.md
 - [catalyst-newsletter-signup](https://github.com/srinathpasupathi/catalyst-newsletter-signup): Collect newsletter signups with a confirmation email. Uses Functions, Data Store, Mail. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-newsletter-signup/main/AGENTS.md
 - [catalyst-graphql-api](https://github.com/srinathpasupathi/catalyst-graphql-api): Offer a GraphQL API over related tables. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-graphql-api/main/AGENTS.md
+- [catalyst-rate-limiter](https://github.com/srinathpasupathi/catalyst-rate-limiter): Limit requests per key, user or address in your own function. Uses Functions, Data Store, Cache. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-rate-limiter/main/AGENTS.md
 
 ## Find a pattern
 
@@ -208,6 +210,7 @@ You can run all their tests, and several also have a local version. To deploy on
 
 - Use the modular `@zcatalyst/*` packages (1.x) on Node.js 22 or later, with the function stack `node24`. On Node 20, npm quietly installs an old 0.0.x version.
 - Await `zcAuth.init(req, { scope })` in every request, or `zcAuth.init(context, { scope })` in a job. Always pass the scope, and pass the app to the service class: `new Datastore(app)`.
+- `catalyst deploy` replaces a function of the same name in the project without a warning. Rename one if two examples use the same function name.
 - A job function ends with `context.closeWithSuccess()` or `context.closeWithFailure()`.
 - Run `npm ci` in the function folder before you deploy. The CLI uploads `node_modules`, and installs packages itself only if that folder is missing.
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.

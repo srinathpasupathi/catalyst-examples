@@ -35,6 +35,7 @@ The tests in the examples use a fake of Catalyst. Passing tests do not prove tha
 
 - Use the modular `@zcatalyst/*` packages (1.x) on Node.js 22 or later, with the function stack `node24`. On Node 20, npm quietly installs an old 0.0.x version.
 - Await `zcAuth.init(req, { scope })` in every request, or `zcAuth.init(context, { scope })` in a job. Always pass the scope, and pass the app to the service class: `new Datastore(app)`.
+- `catalyst deploy` replaces a function of the same name in the project without a warning. Rename one if two examples use the same function name.
 - A job function ends with `context.closeWithSuccess()` or `context.closeWithFailure()`.
 - Run `npm ci` in the function folder before you deploy. The CLI uploads `node_modules`, and installs packages itself only if that folder is missing.
 - If a deploy stops with `socket hang up`, run it again, and check each function: some can be deployed while another is not.
