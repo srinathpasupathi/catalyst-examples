@@ -38,6 +38,8 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Host a FastAPI app | [catalyst-fastapi-inventory-api](https://github.com/srinathpasupathi/catalyst-fastapi-inventory-api) | AppSail, Data Store | Python, FastAPI | Lost connections |
 | Receive forms from a static site | [catalyst-form-backend](https://github.com/srinathpasupathi/catalyst-form-backend) | Functions, Data Store, Mail | Node.js | Sending a real email, and reading the answer with fetch |
 | Share files by a link with an expiry and a download limit | [catalyst-file-share](https://github.com/srinathpasupathi/catalyst-file-share) | Functions, Stratus, Data Store | Node.js | The upload from a browser, which is the first step |
+| Import a large CSV file and resume if time runs out | [catalyst-csv-import-python](https://github.com/srinathpasupathi/catalyst-csv-import-python) | Functions, Job Scheduling, Stratus, Data Store | Python | A job cut off at the time limit, and the curl commands with a real token |
+| Make QR codes and printable label sheets | [catalyst-qr-labels](https://github.com/srinathpasupathi/catalyst-qr-labels) | Functions | Node.js | A sheet printed on real labels, and a scan with a phone |
 
 ### Zoho integrations
 
