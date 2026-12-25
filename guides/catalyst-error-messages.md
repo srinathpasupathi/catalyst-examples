@@ -82,7 +82,7 @@ The Node.js file exports nothing. Add [`module.exports`](https://docs.catalyst.z
 
 ### `missing user credentials`
 
-The SDK was started without a scope or with `user`, and nobody is signed in. For a public endpoint, webhook or job, check the caller yourself and then use `zcAuth.init(req, { scope: 'admin' })`.
+The SDK was started without a scope or with `user`, and nobody is signed in. For a public endpoint, webhook or job, check the caller yourself and then use `zcAuth.init(req, { scope: 'admin' })`, with `context` instead of `req` in a job.
 
 ### `job_name should be within 1-20 char length`
 
@@ -100,7 +100,7 @@ The sender address and its domain both have to be verified, and the domain needs
 
 ### `socket hang up`
 
-The connection broke during the upload. Run the deploy again, and check each function: one can be live while another is not.
+The connection broke during the deploy. Run the deploy again, and check each function: one can be live while another is not.
 
 ### Slate build failed, but the exit code is 0
 

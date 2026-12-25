@@ -63,7 +63,7 @@ SELECT ROWID, title FROM Products WHERE ROWID > 0 ORDER BY ROWID ASC LIMIT 300
 
 Replace 0 with the last ROWID of each page, and stop when fewer than 300 rows come back. This is the pattern in [catalyst-spreadsheet-export](https://github.com/srinathpasupathi/catalyst-spreadsheet-export). Keep ROWIDs as text, because they are too large for a JavaScript number.
 
-With `LIMIT first,count`, the first row is number 1, and 0 gave the same result as 1. Pages of 300 therefore start at 1, 301 and 601. End the sort with `ROWID`, so rows with equal values keep their order between pages. ROWID order is not the order of insertion.
+With `LIMIT first,count`, the first row was number 1 when measured on 25 December 2026, and 0 gave the same result as 1. Pages of 300 therefore start at 1, 301 and 601. End the sort with `ROWID`, so rows with equal values keep their order between pages. ROWID order is not the order of insertion.
 
 ## How does LIKE work?
 

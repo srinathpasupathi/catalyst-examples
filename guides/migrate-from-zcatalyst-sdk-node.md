@@ -126,7 +126,7 @@ A move of the SDK does not change [the limits of your project](https://github.co
 
 ## What was run, and what was only read?
 
-The new calls run in the published examples below. Both packages were also loaded side by side on Node 24, to compare how they start and which methods exist. The old calls come from the [old documentation](https://docs.catalyst.zoho.com/en/sdk/nodejs/v2/cloud-scale/data-store/insert-rows/) and the source of 3.4.0. They were not run against a Catalyst project for this page. The table of differences comes from the source of both.
+The new calls run in the published examples that this page links to. Both packages were also loaded side by side on Node 24, to compare how they start and which methods exist. The old calls come from the [old documentation](https://docs.catalyst.zoho.com/en/sdk/nodejs/v2/cloud-scale/data-store/insert-rows/) and the source of 3.4.0. They were not run against a Catalyst project for this page. The table of differences comes from the source of both.
 
 ## Tested examples
 

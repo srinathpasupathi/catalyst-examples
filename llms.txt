@@ -33,6 +33,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker): Track working time, approve weeks and export them for invoices. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-time-tracker/main/AGENTS.md
 - [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets): Register people for an event and check QR tickets at the door. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-event-tickets/main/AGENTS.md
 - [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval): Send quotes that customers accept or decline online. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-quote-approval/main/AGENTS.md
+- [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base): Publish a help centre that search engines and AI assistants can read. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-knowledge-base/main/AGENTS.md
 
 ## AI and agents
 

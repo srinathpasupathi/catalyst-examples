@@ -39,6 +39,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
 | Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
 | Send quotes that customers accept or decline online | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Functions, Data Store | Node.js | Real phones, and the CSV in Excel |
+| Publish a help centre that search engines and AI assistants can read | [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Functions, Data Store | Node.js | More than 300 articles, and the editor page on a live project |
 
 ### AI and agents
 
