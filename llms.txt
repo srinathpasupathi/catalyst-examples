@@ -32,6 +32,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 - [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found): Run a lost and found desk with photos and claims. Uses Functions, Job Scheduling, Data Store, Stratus. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-lost-and-found/main/AGENTS.md
 - [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker): Track working time, approve weeks and export them for invoices. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-time-tracker/main/AGENTS.md
 - [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets): Register people for an event and check QR tickets at the door. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-event-tickets/main/AGENTS.md
+- [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval): Send quotes that customers accept or decline online. Uses Functions, Data Store. Node.js. Agent notes: https://raw.githubusercontent.com/srinathpasupathi/catalyst-quote-approval/main/AGENTS.md
 
 ## AI and agents
 

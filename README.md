@@ -38,6 +38,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Run a lost and found desk with photos and claims | [catalyst-lost-and-found](https://github.com/srinathpasupathi/catalyst-lost-and-found) | Functions, Job Scheduling, Data Store, Stratus | Node.js | A real daily cron, and the staff page with a key on the live address |
 | Track working time, approve weeks and export them for invoices | [catalyst-time-tracker](https://github.com/srinathpasupathi/catalyst-time-tracker) | Functions, Data Store | Node.js | Opening the CSV in Excel, and weeks with more than 300 rows |
 | Register people for an event and check QR tickets at the door | [catalyst-event-tickets](https://github.com/srinathpasupathi/catalyst-event-tickets) | Functions, Data Store | Node.js | A real phone camera |
+| Send quotes that customers accept or decline online | [catalyst-quote-approval](https://github.com/srinathpasupathi/catalyst-quote-approval) | Functions, Data Store | Node.js | Real phones, and the CSV in Excel |
 
 ### AI and agents
 
