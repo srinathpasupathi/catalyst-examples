@@ -75,6 +75,7 @@ I work on Catalyst at Zoho. These are my own examples, not official Zoho product
 | Publish a help centre that search engines and AI assistants can read | [catalyst-knowledge-base](https://github.com/srinathpasupathi/catalyst-knowledge-base) | Functions, Data Store | Node.js | More than 300 articles, and the editor page on a live project |
 | Keep loyalty points in a ledger for a shop | [catalyst-loyalty-points](https://github.com/srinathpasupathi/catalyst-loyalty-points) | Functions, Data Store | Node.js | The staff page as a deployed web client |
 | Build a to-do app with lists, due dates and undo | [catalyst-todo-app](https://github.com/srinathpasupathi/catalyst-todo-app) | Functions, Data Store | Node.js | Typing the key into the hosted page, and screen readers |
+| Public status page with incidents and a feed | [catalyst-status-page](https://github.com/srinathpasupathi/catalyst-status-page) | Functions, Data Store | Node.js | The team page behind the key on the live address, real phones, and feed readers |
 
 ### AI and agents
 
